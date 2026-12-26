@@ -1,660 +1,309 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shivansh Choudhary — Performance Marketing Expert</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    * { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
-    body { background-color: #060608; color: #f4f4f5; overflow-x: hidden; }
-
-    /* Subtle Animated Grid Background */
-    .bg-grid {
-      background-image: linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
-      background-size: 48px 48px;
-    }
-
-    /* Aurora Ambient Glows */
-    @keyframes floatSlow {
-      0%, 100% { transform: translate(0px, 0px) scale(1); }
-      50% { transform: translate(30px, -25px) scale(1.06); }
-    }
-    .aurora-1 {
-      position: fixed; top: -15%; left: -10%; width: 52vw; height: 52vw;
-      background: radial-gradient(circle, rgba(16,185,129,0.12) 0%, rgba(16,185,129,0) 68%);
-      filter: blur(70px); pointer-events: none; z-index: 0;
-      animation: floatSlow 14s ease-in-out infinite;
-    }
-    .aurora-2 {
-      position: fixed; bottom: -15%; right: -10%; width: 48vw; height: 48vw;
-      background: radial-gradient(circle, rgba(59,130,246,0.11) 0%, rgba(59,130,246,0) 68%);
-      filter: blur(70px); pointer-events: none; z-index: 0;
-      animation: floatSlow 18s ease-in-out infinite reverse;
-    }
-
-    /* Spotlight Hover Card */
-    .spotlight-card {
-      position: relative;
-      background: rgba(17, 17, 20, 0.85);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      overflow: hidden;
-      transition: border-color 0.3s ease, transform 0.3s ease;
-    }
-    .spotlight-card::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(16,185,129,0.11), transparent 60%);
-      opacity: 0;
-      transition: opacity 0.35s ease;
-      pointer-events: none;
-    }
-    .spotlight-card:hover::before { opacity: 1; }
-    .spotlight-card:hover { border-color: rgba(16, 185, 129, 0.35); transform: translateY(-2px); }
-
-    /* Marquee Animation */
-    @keyframes marquee {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: marquee 32s linear infinite;
-    }
-    .marquee-track:hover { animation-play-state: paused; }
-
-    /* Reveal Animation */
-    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    /* Progress Bar Animation */
-    .bar-fill { width: 0; transition: width 1s cubic-bezier(0.22, 1, 0.36, 1); }
-
-    /* SVG Line Draw */
-    @keyframes drawLine {
-      to { stroke-dashoffset: 0; }
-    }
-    .chart-line {
-      stroke-dasharray: 600;
-      stroke-dashoffset: 600;
-      animation: drawLine 2s ease forwards 0.4s;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivansh Choudhary — Performance Marketing &amp; PPC Expert</title>
+<meta name="description" content="Google Ads and Meta Ads, conversion tracking and landing pages, with case study results.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7fc;--card:#ffffff;--ink:#101525;--mute:#525a6e;--line:#dfe4ef;--a:#1a63d8;--b:#0c7f58;--g:linear-gradient(90deg,#1a63d8,#7b3fe4,#0c7f58,#1a63d8);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{font:16px/1.7 "Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+h1,h2,h3,b.n,.slide b,.brand b{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.15}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}h3{font-size:1.12rem;margin-bottom:6px}
+.wrap{max-width:1120px;margin:auto;padding-inline:24px}
+header{position:sticky;top:0;z-index:9;background:rgba(7,8,12,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:70px;gap:12px}
+.brand b{display:block;font-size:1.05rem}.brand small{color:var(--a);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;display:block}
+nav{display:flex;gap:26px;font-size:.9rem;color:var(--mute)}nav a{transition:color .3s}nav a:hover,nav a.on{color:var(--a)}
+.reach{font-style:normal;font-size:.8rem;text-align:right;line-height:1.5}.reach a{display:block}.reach a:hover{color:var(--a)}
+.prog{position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:linear-gradient(90deg,var(--b),var(--a));transform:scaleX(0);transform-origin:left}
+.top{position:relative;overflow:hidden}
+.top:before{content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:760px;max-height:760px;background:radial-gradient(circle,color-mix(in srgb,var(--b) 13%,transparent),transparent 65%);animation:drift 12s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(-80px,60px)}}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;padding-block:76px}
+.hero>div:first-child>*{animation:up 1s var(--ease) both}
+.hero>div:first-child>:nth-child(2){animation-delay:.1s}.hero>div:first-child>:nth-child(3){animation-delay:.2s}.hero>div:first-child>:nth-child(4){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.tag{color:var(--a);font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+h1{font-size:clamp(2.1rem,4.4vw,3.5rem);line-height:1.1}
+h1 em,.end h2 em{font-style:normal;background:linear-gradient(90deg,var(--b),var(--a),var(--b));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+.lead{color:var(--mute);margin-top:20px;max-width:34em;font-size:1.05rem}
+.who{margin-top:26px;border-left:2px solid var(--a);padding-left:14px}.who b{display:block}.who span{color:var(--mute);font-size:.9rem}
+.show{display:grid;background:linear-gradient(160deg,#141722,#0c0e14);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 30px 80px rgba(0,0,0,.5);animation:up 1.1s .25s var(--ease) both}
+.slide{grid-area:1/1;opacity:0;animation:slide 12s var(--ease) infinite both;animation-delay:calc(var(--i)*4s)}
+.slide p{color:var(--mute);font-size:.9rem}.slide b{display:block;font-size:clamp(2.6rem,6vw,4rem);margin:8px 0 0}
+@keyframes slide{0%{opacity:0;transform:translateY(14px)}5%,30%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-10px)}}
+.cols,.tiles{display:flex;gap:14px;height:130px;margin-top:22px;align-items:flex-end}
+.cols>div{flex:1;text-align:center;font-size:.82rem}.cols strong,.cols span{display:block}.cols span{color:var(--mute)}
+.cols u{display:block;border-radius:8px 8px 2px 2px;background:linear-gradient(var(--a),color-mix(in srgb,var(--b) 35%,transparent));transform-origin:bottom;animation:grow 12s var(--ease) infinite both;animation-delay:calc(var(--i)*4s + var(--j)*.15s)}
+.tiles>div{flex:1;border:1px solid var(--line);border-radius:12px;padding:16px 12px}.tiles span{display:block;color:var(--mute);font-size:.76rem}.tiles strong{font-size:1.4rem}
+@keyframes grow{0%{transform:scaleY(0)}12%,100%{transform:scaleY(1)}}
+.stats{border-block:1px solid var(--line);background:var(--card)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-block:26px;gap:16px;text-align:center}
+b.n{display:block;font-size:2rem}.stats span{color:var(--mute);font-size:.85rem}
+.marq{overflow:hidden;padding:20px 0;border-bottom:1px solid var(--line);color:var(--mute);white-space:nowrap;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marq div{display:flex;width:max-content;animation:roll 36s linear infinite}.marq span{padding-right:56px}
+@keyframes roll{to{transform:translateX(-50%)}}
+section.s{padding-top:100px}.hd{margin-bottom:36px;max-width:640px}.sub{color:var(--mute);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.grid.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;position:relative;overflow:hidden}
+.card p{color:var(--mute);font-size:.94rem}
+.card:before,.case:before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--x,50%) var(--y,0),color-mix(in srgb,var(--a) 9%,transparent),transparent 65%);opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover:before,.case:hover:before{opacity:1}
+.ic{width:34px;height:34px;fill:none;stroke:var(--a);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px;stroke-dasharray:90;transition:stroke-dashoffset 1.6s .3s var(--ease)}
+.js .rv:not(.in) .ic{stroke-dashoffset:90}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative}
+.steps:before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:linear-gradient(90deg,var(--b),var(--a));transform-origin:left;transform:scaleX(var(--p,1))}
+.steps i{display:grid;place-content:center;width:40px;height:40px;border-radius:50%;background:var(--bg);border:2px solid var(--a);font-style:normal;font-weight:700;position:relative;margin-bottom:16px}
+.steps p{color:var(--mute);font-size:.9rem}
+.case{display:grid;grid-template-columns:.85fr 1.15fr;background:var(--card);border:1px solid var(--line);border-radius:20px;margin-top:20px;position:relative}
+.case>div{padding:32px;min-width:0}.case>div:first-child{border-right:1px solid var(--line)}
+.case h3{font-size:1.45rem}.case ul,.case .txt{color:var(--mute);font-size:.94rem;margin-top:14px}.case ul{padding-left:18px}.when{color:var(--mute);font-size:.82rem}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:12px}.kpi div{border:1px solid var(--line);border-radius:12px;padding:18px}.kpi span{color:var(--mute);font-size:.84rem}
+.m+.m{margin-top:22px}.m p{display:flex;justify-content:space-between;font-weight:600;font-size:.94rem}.m em{font-style:normal;color:var(--b)}
+.b{display:grid;grid-template-columns:48px 1fr 74px;gap:10px;align-items:center;font-size:.84rem;margin-top:5px}.b small{color:var(--mute)}.b strong{text-align:right}
+.b>div{height:10px;background:#1a1d27;border-radius:9px}.b u{display:block;height:100%;border-radius:9px;background:#555b6b;transform-origin:left;transition:transform 1.4s .2s var(--ease)}
+.new u{background:linear-gradient(90deg,var(--b),var(--a))}.js .rv:not(.in) .b u{transform:scaleX(0)}
+.note{color:var(--mute);font-size:.8rem;margin-top:20px}
+.acc{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);column-gap:40px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 28px}
+.acc li{display:grid;grid-template-columns:1fr auto;column-gap:12px;padding:12px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.acc b{font-size:.93rem}.acc span{grid-column:1;color:var(--mute);font-size:.8rem}.acc i{grid-column:2;grid-row:1/3;align-self:center;font-style:normal;color:var(--a);font-size:.8rem}
+.end{margin-top:120px;border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 0,color-mix(in srgb,var(--a) 10%,transparent),transparent 60%),var(--card);text-align:center;padding-top:80px}
+.end h2{font-size:clamp(1.9rem,4vw,3rem);max-width:17em;margin:auto}.end .sub{max-width:36em;margin:16px auto 0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:left}
+.info a{transition:border-color .3s,transform .5s var(--ease)}.info a:hover{border-color:var(--a);transform:translateY(-4px)}
+.info small{display:block;color:var(--mute)}.info b{font-size:.95rem;overflow-wrap:anywhere}
+.copy{margin-top:56px;padding-block:22px;border-top:1px solid var(--line);color:var(--mute);font-size:.84rem}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*.09s)}
+.js .rv.in{opacity:1;transform:none}
+.art{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:20px;overflow:hidden;transition:scale .8s var(--ease),filter .5s}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about .hd{margin:0}.pic{padding:12px}.pic .art{margin:0}
+.svc{padding:14px 14px 24px}.svc h3,.svc p{padding-inline:10px}
+.art .lift,.art .cursor,.art .heart,.art .bubble,.art .orb,.art .type{transition:transform .8s var(--ease);transform-box:fill-box;transform-origin:center}
+.card:hover .art,.case>div:hover .art{scale:1.035;filter:brightness(1.15) saturate(1.15)}
+.card:hover .lift,.case>div:hover .lift{transform:translateY(-8px)}
+.card:hover .cursor{transform:translate(-44px,-20px)}
+.card:hover .heart{transform:scale(1.3) rotate(-8deg)}
+.card:hover .bubble{transform:translate(8px,-10px)}
+.card:hover .orb,.case>div:hover .orb{transform:scale(1.5)}
+.card:hover .type{transform:scaleX(1.35);transform-origin:left}
+.art .eq{transform-box:fill-box;transform-origin:bottom}.card:hover .eq{animation:eq .9s var(--ease) calc(var(--j)*.06s)}
+@keyframes eq{40%{transform:scaleY(1.35)}}
+.art .draw{stroke-dasharray:320}.card:hover .draw{animation:draw 1.4s var(--ease)}
+@keyframes draw{from{stroke-dashoffset:320}}
+.art .win{animation:blink 3s ease-in-out infinite;animation-delay:calc(var(--j)*-.43s)}
+@keyframes blink{50%{opacity:.3}}
+.js .card.rv,.js .case.rv{transition:opacity .9s var(--ease) calc(var(--i,0)*.09s),transform .9s var(--ease) calc(var(--i,0)*.09s),translate .5s var(--ease),box-shadow .5s,border-color .4s}
+.card:hover,.case:hover{translate:0 -8px;border-color:color-mix(in srgb,var(--a) 50%,transparent);box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 34px color-mix(in srgb,var(--a) 13%,transparent)}
+.svc:after{content:"";position:absolute;top:0;bottom:0;width:45%;left:-70%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.09),transparent);transform:skewX(-18deg);pointer-events:none}
+.svc:hover:after{left:130%;transition:left .9s var(--ease)}
+.card h3{transition:color .3s}.card:hover h3{color:var(--a)}
+.stats .wrap>div{transition:translate .5s var(--ease)}.stats .wrap>div:hover{translate:0 -6px}.stats b.n{transition:color .3s,scale .5s var(--ease)}.stats .wrap>div:hover b{color:var(--a);scale:1.12}
+.steps li i{transition:background .4s,color .4s,scale .5s var(--ease)}.steps li:hover i{background:var(--a);color:#000;scale:1.2}
+.acc li{transition:padding .4s var(--ease),border-color .3s}.acc li:hover{padding-left:10px;border-color:var(--a)}
+.kpi div{transition:translate .4s var(--ease),border-color .3s}.kpi div:hover{translate:0 -4px;border-color:var(--a)}
+.show{transition:translate .5s var(--ease),border-color .4s}.show:hover{translate:0 -8px;border-color:color-mix(in srgb,var(--a) 50%,transparent)}
+.art [fill="#c6f24e"]{fill:var(--a)}.art [stroke="#c6f24e"]{stroke:var(--a)}
+.art [fill="#4fe3c1"]{fill:var(--b)}.art [stroke="#4fe3c1"]{stroke:var(--b)}
+.art [fill="#3d4f19"]{fill:color-mix(in srgb,var(--a) 32%,#151926)}
+h1 em,.end h2 em,.prog{background-image:var(--g);background-size:200% 100%}
+body,.art *,.tag,.brand small,.cta,.card{transition-property:fill,stroke,color,background-color,border-color;transition-duration:.5s}
+.theme{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.theme button{font:600 .76rem "Inter",system-ui,sans-serif;color:var(--mute);background:none;border:0;border-radius:99px;padding:6px 12px;cursor:pointer;white-space:nowrap;transition:background .4s,color .4s,scale .3s var(--ease)}
+.theme button:hover{color:var(--ink);scale:1.05}
+.theme button[aria-pressed=true]{background:var(--a);color:#07080c}
+.theme button:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:44px}
+.cta{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;text-align:left;padding:14px 24px 14px 18px;border-radius:99px;border:1px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--g) border-box;background-size:auto,200% 100%;animation:ring 6s linear infinite;transition:translate .5s var(--ease),scale .5s var(--ease),box-shadow .5s}
+@keyframes ring{to{background-position:0 0,-200% 0}}
+.cta svg{width:42px;height:42px;padding:10px;border-radius:50%;background:var(--a);fill:none;stroke:#07080c;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;transition:rotate .5s var(--ease),background .5s}
+.cta b,.cta small{display:block;line-height:1.35}.cta small{color:var(--mute);font-size:.8rem;overflow-wrap:anywhere}
+.cta i{font-style:normal;color:var(--a);transition:translate .5s var(--ease)}
+.cta:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.14),transparent);transform:skewX(-20deg)}
+.cta:hover{translate:0 -6px;scale:1.03;box-shadow:0 18px 40px color-mix(in srgb,var(--a) 28%,transparent)}
+.cta:hover:after{left:130%;transition:left .8s var(--ease)}
+.cta:hover svg{rotate:-12deg}.cta:hover i{translate:6px 0}.cta:active{scale:.97}
+@media(max-width:1180px){nav{display:none}}
+@media(max-width:700px){header .wrap{height:auto;flex-wrap:wrap;padding-block:10px;row-gap:8px}.theme{order:3;width:100%}.theme button{flex:1}.cta{width:100%;gap:10px;padding:12px 12px 12px 10px}.cta small{font-size:.74rem}.cta i{margin-left:auto}}
+@media(max-width:980px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){nav{display:none}.hero,.case{grid-template-columns:minmax(0,1fr)}.hero{padding-block:48px;gap:36px}.case>div:first-child{border-right:0;border-bottom:1px solid var(--line)}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.steps:before{display:none}.steps li{display:grid;grid-template-columns:40px 1fr;column-gap:16px}.steps i{grid-row:1/3}}
+@media(max-width:640px){.grid,.grid.three,.acc,.info{grid-template-columns:1fr}.stats .wrap{grid-template-columns:1fr 1fr}.acc{padding:8px 18px}.case>div{padding:22px}header .wrap{padding-inline:12px}.brand b{font-size:.82rem}.brand small{font-size:.58rem}.reach{font-size:.66rem}}
+header .wrap{height:74px;justify-content:flex-start;gap:10px;padding-block:0}
+.logo{display:flex;align-items:center;gap:11px;font:500 1.12rem "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+.logo b{font-weight:700;color:var(--a)}
+.logo svg{width:46px;height:46px;fill:none;flex:none;transition:rotate .5s var(--ease),scale .5s var(--ease)}
+.logo .ring{fill:var(--card);stroke:var(--a);stroke-width:2}
+.logo .lb{fill:var(--b);transform-box:fill-box;transform-origin:bottom;animation:lb 2.8s ease-in-out infinite}
+.logo .lb:nth-of-type(3){animation-delay:.2s}.logo .lb:nth-of-type(4){animation-delay:.4s}
+@keyframes lb{50%{transform:scaleY(.6)}}
+.logo .arr{stroke:var(--a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;animation:arr 2.8s var(--ease) infinite}
+@keyframes arr{0%{stroke-dashoffset:60}45%,100%{stroke-dashoffset:0}}
+.logo:hover svg{rotate:-8deg;scale:1.08}
+.pill,.reach a{display:flex;align-items:center;gap:9px;border-radius:99px;white-space:nowrap;transition:translate .4s var(--ease),box-shadow .4s,background .4s}
+.pill{border:1px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--g) border-box;background-size:auto,200% 100%;animation:ring 6s linear infinite;padding:8px 16px;font-size:.78rem;font-weight:600}
+.spark{display:flex;align-items:flex-end;gap:2px;height:14px}.spark u{width:3px;height:100%;border-radius:2px;background:var(--a);transform-origin:bottom;animation:lb 1.4s ease-in-out infinite}
+.spark u:nth-child(1){height:45%}.spark u:nth-child(2){height:70%;animation-delay:.2s}.spark u:nth-child(3){height:55%;animation-delay:.4s}.spark u:nth-child(4){animation-delay:.6s}
+.theme{margin-left:auto}
+.reach{display:flex;gap:8px;text-align:left}
+.reach a{border:1px solid var(--line);background:var(--card);padding:8px 14px;font-weight:600}
+.reach a:last-child{background:var(--a);border-color:var(--a);color:#07080c}
+.reach svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.reach a:hover,.pill:hover{color:inherit;translate:0 -3px;box-shadow:0 10px 24px color-mix(in srgb,var(--a) 28%,transparent)}
+.reach a:last-child:hover{color:#07080c}
+.reach a:hover svg{animation:wig .6s}@keyframes wig{25%{rotate:-18deg}75%{rotate:14deg}}
+header nav{display:flex;justify-content:center;gap:6px;padding:0 12px 9px;overflow-x:auto}
+header nav a{padding:4px 14px;border-radius:99px;font-size:.84rem;white-space:nowrap}header nav a.on,header nav a:hover{background:color-mix(in srgb,var(--a) 14%,transparent)}
+@media(max-width:1150px){.pill{display:none}}
+@media(max-width:700px){header .wrap{height:auto;padding-block:10px 8px;gap:8px}.logo{font-size:.92rem;gap:8px}.logo svg{width:38px;height:38px}
+.reach{margin-left:auto;gap:6px}.reach a{padding:0;width:36px;height:36px;justify-content:center}.reach span{display:none}
+.pill{display:flex;order:2;width:100%;justify-content:center;padding:6px 10px;font-size:.72rem}.theme{order:3;margin-left:0}
+header nav{display:none}header .wrap{padding-bottom:10px}html{scroll-padding-top:170px}}
+@media(max-width:360px){.logo span{font-size:.8rem}}
+header{background:rgba(255,255,255,.88);box-shadow:0 4px 24px rgba(30,50,100,.06)}
+.skillset{display:flex;gap:6px;margin-left:auto}@media(min-width:701px){.sk{padding:7px 10px}.pill{padding:8px 12px}.reach a{padding:8px 11px}}
+.sk{display:flex;align-items:center;gap:7px;padding:7px 14px;border-radius:99px;font-size:.78rem;font-weight:700;white-space:nowrap;border:1.5px solid;animation:float 3s ease-in-out infinite;position:relative;overflow:hidden}
+.sk.g{color:#1a63d8;background:#e9f1fe;border-color:#b9d1fa}
+.sk.m{color:#6a35cc;background:#f2ecfd;border-color:#d8c8f8;animation-delay:-1.5s}
+.sk svg,.mk svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sk svg{animation:pop 3s ease-in-out infinite}.sk.m svg{animation-delay:-1.5s}
+.sk:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.9),transparent);animation:sweep 3.6s ease-in-out infinite}
+.sk.m:after{animation-delay:-1.8s}
+@keyframes float{50%{transform:translateY(-4px)}}@keyframes pop{50%{scale:1.25;rotate:-8deg}}@keyframes sweep{60%,100%{left:130%}}
+.acc li{grid-template-columns:52px 1fr auto}.acc .mk{grid-column:1;grid-row:1/3;display:flex;align-items:center}
+.acc b{grid-column:2}.acc span{grid-column:2}.acc i{grid-column:3}
+.mk u{display:grid;place-content:center;width:30px;height:30px;border-radius:50%;text-decoration:none;border:2px solid var(--card)}
+.mk u+u{margin-left:-10px}.mk .g{background:#e9f1fe;color:#1a63d8}.mk .m{background:#f2ecfd;color:#6a35cc}
+.pill{color:var(--ink)}
+.reach a:last-child,.reach a:last-child:hover,.steps li:hover i{color:#fff}
+.cta svg{stroke:#fff}
+.show{background:linear-gradient(160deg,#fff,#eef3ff);box-shadow:0 30px 70px rgba(30,50,100,.12)}
+.card,.case,.acc{box-shadow:0 6px 22px rgba(30,50,100,.06)}
+.card:hover,.case:hover{box-shadow:0 24px 46px rgba(30,50,100,.14)}
+.b>div{background:#e9edf5}.b u{background:#b4bbcb}.new u{background:linear-gradient(90deg,var(--b),var(--a))}
+.svc:after,.cta:after{background:linear-gradient(100deg,transparent,rgba(26,99,216,.09),transparent)}
+.cols u{background:linear-gradient(var(--a),color-mix(in srgb,var(--b) 45%,#fff))}
+.art rect[fill="#151926"]{fill:#eaf0fc}
+.art [fill="#0c0e14"]{fill:#fff}
+.art [fill="#222839"],.art [fill="#27314a"]{fill:#d9e2f6}
+.art [fill="#323c5a"]{fill:#bccbee}
+.art [fill="#2a3042"],.art [fill="#3a4157"]{fill:#c9d2e6}
+.art [fill="#59617a"]{fill:#8c97b3}
+.art [fill="#f4f5f7"]{fill:#1f2942}
+.art .lift>path[fill="#f4f5f7"]{fill:#fff;stroke:var(--a);stroke-width:3}
+.art path.cursor{fill:#1f2942;stroke:#fff}
+.art [fill="#3d4f19"]{fill:color-mix(in srgb,var(--a) 35%,#fff)}
+.art .draw[stroke]{stroke:var(--a)}.art path[stroke="#0c0e14"]{stroke:#fff}
+@media(max-width:700px){.skillset{order:3;width:100%;margin:0}.sk{flex:1;justify-content:center}}
+.top{background:#1a56db;color:#fff}.top:before{background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%)}
+.hero .lead,.hero .who span{color:#e3ebff}.hero .who{border-color:#ffd23f}.hero h1 em{background:none;color:#ffd23f;animation:none}
+.show{color:var(--ink);border:0;box-shadow:0 30px 70px rgba(5,20,70,.35)}
+.stats{background:#ffd23f;border:0}.stats span{color:#2a2410;font-weight:500}.stats .wrap>div:hover b{color:#1a56db}
+.marq{background:#101a3f;color:#fff;border:0;font-weight:600}
+section.s{padding-block:88px;box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax);background:var(--band)}
+#about{--band:#ffffff}#services{--band:#6a35cc}#process{--band:#0c7f58}#work{--band:#e8efff}.expect{--band:#ff7a59}#brands{--band:#fff4d6}
+#services .hd,#process .hd{color:#fff}#services .tag,#process .tag{color:#ffd23f}
+#services .card{color:var(--ink);border:0}
+#process .steps{color:#fff}#process .steps p{color:#e1f5ec}#process .steps:before{background:#ffd23f}#process .steps i{background:#0c7f58;border-color:#ffd23f}#process .steps li:hover i{background:#ffd23f;color:#101525}
+.expect .hd,.expect .tag,.expect .sub{color:#101525}.expect .card{border:0;border-top:6px solid #101a3f}
+#brands .acc{border:0}
+.case{border:0;border-left:6px solid #1a56db}.case:nth-of-type(2){border-left-color:#6a35cc}.case:nth-of-type(3){border-left-color:#e4572e}
+.end{margin-top:0;background:#101a3f;color:#fff;border:0}.end .sub,.copy{color:#c5cdea}.copy{border-color:#2c3a6e}.end h2 em{background:none;color:#ffd23f;animation:none}
+.end .cta{color:var(--ink);animation:none;background:#fff;border:0}.end .cta:hover{box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.cta:nth-child(1) svg{background:#0c7f58}.cta:nth-child(2) svg{background:#1a56db}.cta:nth-child(3) svg{background:#6a35cc}
+@media(max-width:640px){section.s{padding-block:60px}}
+:root{--a:#1f5eff;--b:#0b8f8a;--g:linear-gradient(90deg,#1f5eff,#0b8f8a,#1f5eff)}
+.top{background:#0b1b3f}.top:before{background:radial-gradient(circle,rgba(31,94,255,.45),transparent 65%)}
+.hero h1 em,.end h2 em{color:#ffb224}.hero .who{border-color:#ffb224}.hero .lead,.hero .who span{color:#c9d5f2}
+.stats{background:#ffb224}.stats span{color:#0b1b3f}.stats b.n{color:#0b1b3f}.stats .wrap>div:hover b{color:#fff}
+.marq{background:#fff;color:#0b1b3f;border-bottom:1px solid var(--line)}
+#about{--band:#ffffff}#services{--band:#0b1b3f}#process{--band:#f1f5ff}#work{--band:#ffffff}.expect{--band:#1f5eff}#brands{--band:#f1f5ff}
+#services .tag{color:#ffb224}
+#process .hd{color:var(--ink)}#process .tag{color:var(--a)}#process .steps{color:var(--ink)}#process .steps p{color:var(--mute)}#process .steps:before{background:var(--a)}#process .steps i{background:#fff;border-color:var(--a);color:var(--ink)}#process .steps li:hover i{background:var(--a);color:#fff}
+.expect .hd,.expect .sub{color:#fff}.expect .tag{color:#ffd58a}.expect .card{border-top-color:#ffb224}
+#work .case{border:1px solid var(--line);border-left:6px solid var(--a)}
+.end{background:#0b1b3f}.copy{border-color:#22366b}
+.cta:nth-child(n) svg{background:var(--a)}
+.acc li,.acc li:hover{grid-template-columns:46px 1fr auto;column-gap:12px;align-items:center}
+.acc .lg{grid-column:1;grid-row:1/3;width:44px;height:44px;border-radius:13px;display:grid;place-content:center;text-decoration:none;color:#fff;font:700 .9rem "Space Grotesk",system-ui,sans-serif;transition:rotate .4s var(--ease),scale .4s var(--ease)}
+.lg.c0{background:#1f5eff}.lg.c1{background:#0b1b3f}.lg.c2{background:#0b7a76}.lg.c3{background:#ffb224}.acc .lg.c3{color:#0b1b3f}
+.acc li:hover .lg{rotate:-8deg;scale:1.1}
+.acc i{display:flex;align-items:center;gap:8px}.acc i .mk{display:flex;grid-column:auto;grid-row:auto;color:inherit}.acc i .mk u{width:26px;height:26px}.acc i .mk svg{width:14px;height:14px}
+@media(max-width:640px){.acc i{flex-direction:column;gap:2px;font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before{animation:none!important;transition:none!important}.slide:first-child{opacity:1}.js .rv{opacity:1;transform:none}.js .rv:not(.in) .b u{transform:none}.js .rv:not(.in) .ic{stroke-dashoffset:0}}
+</style>
 </head>
-<body class="bg-grid antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
-  <div class="aurora-1"></div>
-  <div class="aurora-2"></div>
+<body>
+<header><div class="wrap"><a class="logo" href="#top" aria-label="Shivansh Choudhary, home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect class="ring" x="2" y="2" width="44" height="44" rx="13"/><rect class="lb" x="12" y="27" width="6" height="10" rx="2"/><rect class="lb" x="21" y="21" width="6" height="16" rx="2"/><rect class="lb" x="30" y="15" width="6" height="22" rx="2"/><path class="arr" d="M11 21l10-8 6 4 10-8M31 9h6v6"/></svg><span>Shivansh <b>Choudhary</b></span></a>
+<a class="pill" href="#services"><span class="spark" aria-hidden="true"><u></u><u></u><u></u><u></u></span>Performance Marketing &amp; PPC Expert</a>
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-50 backdrop-blur-xl bg-[#060608]/80 border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#top" class="flex items-center gap-2.5 font-bold tracking-tight text-white">
-        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-blue-500 flex items-center justify-center text-black font-extrabold text-sm">SC</span>
-        <span>Shivansh Choudhary</span>
-      </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
-        <a href="#expertise" class="hover:text-white transition">Expertise</a>
-        <a href="#case-studies" class="hover:text-white transition">Case Studies</a>
-        <a href="#brands" class="hover:text-white transition">Accounts</a>
-        <a href="#experience" class="hover:text-white transition">Experience</a>
-        <a href="#contact" class="px-4 py-1.5 rounded-full bg-emerald-500 text-black font-semibold hover:bg-emerald-400 transition">Let's Talk</a>
-      </nav>
-    </div>
-  </header>
+<div class="skillset" aria-label="Skills: Google Ads and Meta Ads"><span class="sk g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg>Google Ads</span><span class="sk m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg>Meta Ads</span></div>
+<address class="reach"><a href="tel:+919997942929" title="+91 9997942929"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4c0 1-1 2-2 2A17 17 0 0 1 4 5c0-1 1-2 2-2z"/></svg><span>+91 9997942929</span></a><a href="mailto:Shivanshchoudhary100@gmail.com" title="Shivanshchoudhary100@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span>Email me</span></a></address></div><nav><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Results</a><a href="#brands">Accounts</a><a href="#contact">Contact</a></nav><div class="prog"></div></header>
+<main id="top">
+<div class="top"><div class="wrap hero">
+<div>
+<h1>Paid ads built to bring <em>measurable growth.</em></h1>
+<p class="lead">I plan, launch and improve Google Ads and Meta Ads campaigns, with conversion tracking that shows what your budget is doing.</p>
+<div class="who"><b>Shivansh Choudhary</b><span>Google Ads, Meta Ads, tracking and landing pages</span></div></div>
+<div class="show"><div class="slide" style="--i:0"><p>Residential real estate</p><b>1,285</b><p>leads in the first 5 months</p><div class="tiles"><div><span>Cost per lead</span><strong>$41</strong></div><div><span>Conversion rate</span><strong>9.8%</strong></div><div><span>Units sold</span><strong>37</strong></div></div></div><div class="slide" style="--i:1"><p>Dental clinic</p><b>+352%</b><p>more conversions</p><div class="cols"><div><strong>159</strong><u style="height:18px;--j:0"></u><span>Before</span></div><div><strong>719</strong><u style="height:80px;--j:1"></u><span>After</span></div></div></div><div class="slide" style="--i:2"><p>Combat sports and fitness</p><b>−86%</b><p>lower average CPC</p><div class="cols"><div><strong>£2.30</strong><u style="height:80px;--j:0"></u><span>Before</span></div><div><strong>£0.32</strong><u style="height:11px;--j:1"></u><span>After</span></div></div></div></div>
+</div></div>
+<div class="stats"><div class="wrap rv">
+<div><b class="n">+352%</b><span>conversions in one case study</span></div><div><b class="n">22+</b><span>accounts worked on</span></div><div><b class="n">6+</b><span>ad platforms</span></div><div><b class="n">1,285</b><span>leads in one case study</span></div>
+</div></div>
+<div class="marq" aria-hidden="true"><div><span>Google Ads</span><span>Meta Ads</span><span>Tag Manager</span><span>Analytics 4</span><span>Microsoft Clarity</span><span>SpyFu</span><span>TikTok Ads</span><span>Microsoft Ads</span><span>LinkedIn Ads</span><span>ChatGPT Ads</span><span>Google Ads</span><span>Meta Ads</span><span>Tag Manager</span><span>Analytics 4</span><span>Microsoft Clarity</span><span>SpyFu</span><span>TikTok Ads</span><span>Microsoft Ads</span><span>LinkedIn Ads</span><span>ChatGPT Ads</span></div></div>
 
-  <main id="top" class="relative z-10 max-w-6xl mx-auto px-5">
-    <!-- Hero Section -->
-    <section class="pt-20 pb-16 md:pt-28 md:pb-24 grid md:grid-cols-12 gap-12 items-center">
-      <div class="md:col-span-7 reveal">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-medium mb-6">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          Performance Marketing Expert &bull; 1.5 Years Experience
-        </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white">
-          Scaling Paid Acquisition into <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-blue-400">Predictable Revenue.</span>
-        </h1>
-        <p class="mt-6 text-zinc-400 text-base sm:text-lg leading-relaxed max-w-xl">
-          Results-focused Performance Marketing Expert building, launching, and scaling high-ROI campaigns across <strong class="text-zinc-200">Google Ads</strong> and <strong class="text-zinc-200">Meta Ads</strong>—with working knowledge of TikTok, Microsoft/Bing, LinkedIn, and ChatGPT Ads. Backed by clean conversion tracking (GTM, GA4, Meta Pixel, Microsoft Clarity), high-converting landing pages, and AI-assisted creative workflows.
-        </p>
-        <div class="mt-8 flex flex-wrap items-center gap-4">
-          <a href="#case-studies" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm transition shadow-lg shadow-emerald-500/20">
-            View Case Studies
-          </a>
-          <a href="#contact" class="px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium text-sm transition">
-            Get in Touch
-          </a>
-        </div>
-      </div>
+<section class="s wrap about" id="about"><div class="hd rv"><p class="tag">About me</p><h2>Data first, creative close behind.</h2><p class="sub">I connect the ad, the landing page and the tracking, so you can see where leads and sales come from and where money is being wasted. I hold an MBA in Business Analytics and a BA in Economics.</p></div><div class="card pic rv"><svg class="art" viewBox="0 0 320 220" role="img" aria-label="Illustration of an ad performance report"><rect width="320" height="220" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="220" r="80" fill="#4fe3c1" opacity=".12"/><rect x="24" y="24" width="200" height="170" rx="14" fill="#0c0e14" class=""/><rect x="40" y="40" width="80" height="9" rx="4" fill="#f4f5f7" class=""/><rect x="40" y="56" width="50" height="6" rx="3" fill="#59617a" class=""/><rect class="eq" style="--j:0" x="42" y="148" width="18" height="30" rx="4" fill="#3d4f19"/><rect class="eq" style="--j:1" x="70" y="130" width="18" height="48" rx="4" fill="#3d4f19"/><rect class="eq" style="--j:2" x="98" y="138" width="18" height="40" rx="4" fill="#3d4f19"/><rect class="eq" style="--j:3" x="126" y="112" width="18" height="66" rx="4" fill="#3d4f19"/><rect class="eq" style="--j:4" x="154" y="98" width="18" height="80" rx="4" fill="#3d4f19"/><rect class="eq" style="--j:5" x="182" y="78" width="18" height="100" rx="4" fill="#c6f24e"/><g class="lift"><rect x="196" y="54" width="100" height="66" rx="12" fill="#222839" class=""/><circle cx="228" cy="87" r="20" fill="none" stroke="#3a4157" stroke-width="8"/><path d="M228 67a20 20 0 1 1-19 26" fill="none" stroke="#4fe3c1" stroke-width="8" stroke-linecap="round"/><rect x="258" y="78" width="28" height="7" rx="3" fill="#f4f5f7" class=""/><rect x="258" y="92" width="20" height="6" rx="3" fill="#59617a" class=""/></g><g class="bubble"><rect x="206" y="138" width="88" height="40" rx="12" fill="#c6f24e" class=""/><path d="M220 166l16-14 12 7 30-18m-12 0h12v12" fill="none" stroke="#0c0e14" stroke-width="3" stroke-linecap="round"/></g></svg></div></section>
+<section class="s wrap" id="services"><div class="hd rv"><p class="tag">Services</p><h2>What I can take care of</h2></div><div class="grid"><article class="card svc rv" style="--i:0"><svg class="art" viewBox="0 0 320 180" role="img" aria-label="Illustration of a search results page with a highlighted ad"><rect width="320" height="180" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="180" r="80" fill="#4fe3c1" opacity=".12"/><rect x="40" y="22" width="240" height="30" rx="15" fill="#0c0e14" class=""/><circle cx="60" cy="37" r="6" fill="none" stroke="#c6f24e" stroke-width="2.5"/><rect x="76" y="33" width="110" height="8" rx="4" fill="#3a4157" class="type"/><g class="lift"><rect x="40" y="66" width="240" height="50" rx="10" fill="#222839" class=""/><rect x="52" y="76" width="26" height="12" rx="3" fill="#c6f24e" class=""/><rect x="86" y="78" width="130" height="8" rx="4" fill="#f4f5f7" class=""/><rect x="52" y="96" width="200" height="7" rx="3" fill="#59617a" class=""/></g><rect x="40" y="126" width="180" height="8" rx="6" fill="#2a3042" class=""/><rect x="40" y="142" width="220" height="8" rx="6" fill="#2a3042" class=""/><rect x="40" y="158" width="150" height="8" rx="6" fill="#2a3042" class=""/><path class="cursor" d="M230 100l0 30 8-7 6 13 7-3-6-12 11-1z" fill="#f4f5f7" stroke="#0c0e14" stroke-width="1.5"/></svg><h3>Google Ads</h3><p>Search, Shopping, Display and App Install campaigns, including new account launches.</p></article><article class="card svc rv" style="--i:1"><svg class="art" viewBox="0 0 320 180" role="img" aria-label="Illustration of a phone showing a social ad"><rect width="320" height="180" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="180" r="80" fill="#4fe3c1" opacity=".12"/><rect x="108" y="12" width="104" height="190" rx="18" fill="#0c0e14" class=""/><rect x="118" y="26" width="12" height="12" rx="6" fill="#4fe3c1" class=""/><rect x="136" y="29" width="50" height="6" rx="3" fill="#59617a" class=""/><g class="lift"><rect x="116" y="46" width="88" height="80" rx="8" fill="#27314a" class=""/><circle cx="182" cy="66" r="9" fill="#c6f24e"/><path d="M116 126l30-40 22 28 14-16 22 28z" fill="#4fe3c1" opacity=".8"/></g><rect x="118" y="136" width="70" height="7" rx="3" fill="#59617a" class=""/><rect x="118" y="152" width="84" height="18" rx="9" fill="#c6f24e" class=""/><g class="heart"><circle cx="234" cy="62" r="20" fill="#222839"/><path d="M234 72c-18-11-9-24 0-15 9-9 18 4 0 15z" fill="#c6f24e"/></g><g class="bubble"><rect x="48" y="96" width="48" height="30" rx="12" fill="#222839" class=""/><circle cx="62" cy="111" r="3" fill="#4fe3c1"/><circle cx="72" cy="111" r="3" fill="#4fe3c1"/><circle cx="82" cy="111" r="3" fill="#4fe3c1"/></g></svg><h3>Meta Ads</h3><p>Sales, Leads and Awareness campaigns with full-funnel retargeting.</p></article><article class="card svc rv" style="--i:2"><svg class="art" viewBox="0 0 320 180" role="img" aria-label="Illustration of an analytics dashboard"><rect width="320" height="180" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="180" r="80" fill="#4fe3c1" opacity=".12"/><rect x="30" y="22" width="260" height="140" rx="12" fill="#0c0e14" class=""/><rect x="44" y="34" width="72" height="34" rx="8" fill="#222839" class=""/><rect x="52" y="43" width="30" height="5" rx="2" fill="#59617a" class=""/><rect x="52" y="54" width="46" height="7" rx="3" fill="#c6f24e" class=""/><rect x="126" y="34" width="72" height="34" rx="8" fill="#222839" class=""/><rect x="134" y="43" width="30" height="5" rx="2" fill="#59617a" class=""/><rect x="134" y="54" width="46" height="7" rx="3" fill="#f4f5f7" class=""/><rect x="208" y="34" width="72" height="34" rx="8" fill="#222839" class=""/><rect x="216" y="43" width="30" height="5" rx="2" fill="#59617a" class=""/><rect x="216" y="54" width="46" height="7" rx="3" fill="#f4f5f7" class=""/><rect class="eq" style="--j:0" x="46" y="128" width="18" height="22" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:1" x="76" y="116" width="18" height="34" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:2" x="106" y="122" width="18" height="28" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:3" x="136" y="104" width="18" height="46" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:4" x="166" y="110" width="18" height="40" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:5" x="196" y="92" width="18" height="58" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:6" x="226" y="98" width="18" height="52" rx="4" fill="#4fe3c1" opacity=".35"/><rect class="eq" style="--j:7" x="256" y="84" width="18" height="66" rx="4" fill="#4fe3c1" opacity=".35"/><path class="draw" d="M55 130L85 116L115 122L145 100L175 108L205 90L235 94L265 76" fill="none" stroke="#c6f24e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Tracking and analytics</h3><p>GTM, GA4, Meta Pixel, Microsoft Clarity and UTM structure.</p></article><article class="card svc rv" style="--i:3"><svg class="art" viewBox="0 0 320 180" role="img" aria-label="Illustration of a landing page layout"><rect width="320" height="180" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="180" r="80" fill="#4fe3c1" opacity=".12"/><rect x="46" y="20" width="228" height="180" rx="12" fill="#0c0e14" class=""/><circle cx="62" cy="34" r="4" fill="#c6f24e"/><circle cx="76" cy="34" r="4" fill="#4fe3c1"/><circle cx="90" cy="34" r="4" fill="#59617a"/><rect x="62" y="54" width="104" height="11" rx="4" fill="#f4f5f7" class=""/><rect x="62" y="72" width="84" height="11" rx="4" fill="#f4f5f7" class=""/><rect x="62" y="92" width="96" height="6" rx="3" fill="#59617a" class=""/><rect x="62" y="104" width="80" height="6" rx="3" fill="#59617a" class=""/><rect x="62" y="122" width="66" height="20" rx="10" fill="#c6f24e" class="lift"/><g class="lift"><rect x="184" y="52" width="74" height="92" rx="10" fill="#27314a" class=""/><rect x="194" y="66" width="54" height="10" rx="3" fill="#3a4157" class=""/><rect x="194" y="84" width="54" height="10" rx="3" fill="#3a4157" class=""/><rect x="194" y="102" width="54" height="10" rx="3" fill="#3a4157" class=""/><rect x="194" y="122" width="54" height="12" rx="4" fill="#4fe3c1" class=""/></g></svg><h3>Creative and landing pages</h3><p>Ad creatives, short video hooks, landing page design and A/B tests.</p></article></div></section>
+<section class="s wrap" id="process"><div class="hd rv"><p class="tag">Process</p><h2>How a campaign comes together</h2></div><ol class="steps"><li class="rv" style="--i:0"><i>1</i><h3>Audit</h3><p>Review the account, website, competitors and keywords to find wasted spend.</p></li><li class="rv" style="--i:1"><i>2</i><h3>Track</h3><p>Set up forms, calls, purchases and clicks so every result is counted.</p></li><li class="rv" style="--i:2"><i>3</i><h3>Build</h3><p>Structure campaigns, keywords, audiences, ads and landing pages.</p></li><li class="rv" style="--i:3"><i>4</i><h3>Optimize</h3><p>Trim search terms, adjust bids and test ads and pages.</p></li><li class="rv" style="--i:4"><i>5</i><h3>Report</h3><p>Share what changed, what it did and what comes next, every week.</p></li></ol></section>
 
-      <!-- Animated Hero Dashboard Card -->
-      <div class="md:col-span-5 reveal">
-        <div class="spotlight-card rounded-2xl p-6 shadow-2xl">
-          <div class="flex items-center justify-between mb-5">
-            <div>
-              <p class="text-xs text-zinc-500 uppercase tracking-wider">Portfolio Performance</p>
-              <h3 class="text-lg font-bold text-white">Multi-Account Growth</h3>
-            </div>
-            <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 text-xs font-semibold">LIVE</span>
-          </div>
+<section class="s wrap" id="work"><div class="hd rv"><p class="tag">Results</p><h2>Case studies with real numbers</h2><p class="sub">Client names, logos, URLs and locations are omitted to keep them confidential.</p></div>
+<article class="case rv"><div><svg class="art" viewBox="0 0 320 170" role="img" aria-label="Illustration of apartment buildings"><rect width="320" height="170" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="170" r="80" fill="#4fe3c1" opacity=".12"/><rect x="70" y="50" width="60" height="100" rx="6" fill="#27314a" class=""/><rect x="136" y="22" width="66" height="128" rx="6" fill="#323c5a" class=""/><rect x="208" y="70" width="46" height="80" rx="6" fill="#27314a" class=""/><rect class="win" style="--j:5" x="82" y="84" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:4" x="82" y="104" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:3" x="82" y="124" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:6" x="104" y="84" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:5" x="104" y="104" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:4" x="104" y="124" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:3" x="150" y="84" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:2" x="150" y="104" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:1" x="150" y="124" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:1" x="176" y="84" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:0" x="176" y="104" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:6" x="176" y="124" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:5" x="222" y="84" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:4" x="222" y="104" width="10" height="10" rx="2" fill="#c6f24e"/><rect class="win" style="--j:3" x="222" y="124" width="10" height="10" rx="2" fill="#c6f24e"/><rect x="40" y="148" width="240" height="4" rx="2" fill="#4fe3c1" class=""/></svg><p class="tag">Google Ads · Lead generation</p><h3>Residential real estate</h3><p class="when">First 5 months</p>
+<ul><li>High-intent Search ad groups</li><li>Display remarketing and YouTube walkthrough ads</li><li>Landing page upgrades: sticky form, WhatsApp, floor plans, speed</li><li>Call, form, WhatsApp and brochure tracking</li><li>Target CPA bidding, negative keywords and A/B tests</li></ul></div>
+<div class="kpi"><div><b class="n">1,285</b><span>total leads</span></div><div><b class="n">$41</b><span>cost per lead</span></div><div><b class="n">9.8%</b><span>conversion rate</span></div><div><b class="n">37</b><span>units sold</span></div><div style="grid-column:1/-1"><b class="n">12x</b><span>estimated return on ad spend</span></div></div></article>
+<article class="case rv"><div><svg class="art" viewBox="0 0 320 170" role="img" aria-label="Illustration of a tooth"><rect width="320" height="170" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="170" r="80" fill="#4fe3c1" opacity=".12"/><g class="lift"><path d="M160 38c22-18 60-8 56 30-3 26-14 30-17 58-3 24-22 22-25-2-3-22-25-22-28 0-3 24-22 26-25 2-3-28-14-32-17-58-4-38 34-48 56-30z" fill="#f4f5f7"/></g><path class="win" style="--j:0" d="M72 47l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#c6f24e"/><path class="win" style="--j:2" d="M250 35l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#c6f24e"/><path class="win" style="--j:4" d="M246 113l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#c6f24e"/></svg><p class="tag">Google Ads · Local healthcare</p><h3>General and cosmetic dental clinic</h3><p class="when">Apr 2024 – Apr 2025 vs Apr 2025 – Jan 2026</p><p class="txt">Tightened search intent around routine, cosmetic and restorative care, with clearer calls to action and trust-focused landing pages.</p></div>
+<div><div class="m"><p><span>Conversions</span><em>+352%</em></p><div class="b"><small>Before</small><div><u style="width:22.1%"></u></div><strong>159</strong></div><div class="b new"><small>After</small><div><u style="width:100.0%"></u></div><strong>719</strong></div></div><div class="m"><p><span>Cost per conversion</span><em>−63%</em></p><div class="b"><small>Before</small><div><u style="width:100.0%"></u></div><strong>CA$20.31</strong></div><div class="b new"><small>After</small><div><u style="width:37.2%"></u></div><strong>CA$7.55</strong></div></div><div class="m"><p><span>Average CPC</span><em>−37%</em></p><div class="b"><small>Before</small><div><u style="width:100.0%"></u></div><strong>CA$1.08</strong></div><div class="b new"><small>After</small><div><u style="width:63.0%"></u></div><strong>CA$0.68</strong></div></div><p class="note">Impressions: 807K before, 150K after. Spend: CA$3.23K before, CA$5.43K after.</p></div></article>
+<article class="case rv"><div><svg class="art" viewBox="0 0 320 170" role="img" aria-label="Illustration of a boxing glove"><rect width="320" height="170" fill="#151926"/><circle class="orb" cx="270" cy="30" r="70" fill="#c6f24e" opacity=".12"/><circle class="orb o2" cx="40" cy="170" r="80" fill="#4fe3c1" opacity=".12"/><g class="lift"><path d="M118 62c2-36 80-44 92-4 8 28-6 52-28 62l-4 8h-52l-2-20c-18-6-34-22-24-34 6-8 14-2 18 4z" fill="#c6f24e"/><path d="M118 62c4 14 14 22 30 22" fill="none" stroke="#0c0e14" stroke-width="4" stroke-linecap="round"/><rect x="122" y="132" width="62" height="24" rx="6" fill="#4fe3c1" class=""/></g><path class="win" style="--j:0" d="M232 54h24" stroke="#4fe3c1" stroke-width="4" stroke-linecap="round"/><path class="win" style="--j:2" d="M240 78h24" stroke="#4fe3c1" stroke-width="4" stroke-linecap="round"/><path class="win" style="--j:4" d="M230 102h24" stroke="#4fe3c1" stroke-width="4" stroke-linecap="round"/></svg><p class="tag">Google Ads · Shopping and Search</p><h3>Combat sports and fitness</h3><p class="when">Dec 2023 – Nov 2024 vs Dec 2024 – Dec 2025</p><p class="txt">Restructured around high-intent Shopping segments and low-CPC Search to protect ready-to-buy demand.</p></div>
+<div><div class="m"><p><span>Conversions</span><em>+97%</em></p><div class="b"><small>Before</small><div><u style="width:50.8%"></u></div><strong>513</strong></div><div class="b new"><small>After</small><div><u style="width:100.0%"></u></div><strong>1,010</strong></div></div><div class="m"><p><span>Cost per conversion</span><em>−45%</em></p><div class="b"><small>Before</small><div><u style="width:100.0%"></u></div><strong>£22.34</strong></div><div class="b new"><small>After</small><div><u style="width:54.5%"></u></div><strong>£12.18</strong></div></div><div class="m"><p><span>Average CPC</span><em>−86%</em></p><div class="b"><small>Before</small><div><u style="width:100.0%"></u></div><strong>£2.30</strong></div><div class="b new"><small>After</small><div><u style="width:13.9%"></u></div><strong>£0.32</strong></div></div><p class="note">Impressions: 2.27M before, 2.07M after. Spend: £11.46K before, £12.3K after.</p></div></article></section>
 
-          <div class="grid grid-cols-2 gap-3 mb-5">
-            <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5">
-              <p class="text-[11px] text-zinc-500">Top Conversion Lift</p>
-              <p class="text-2xl font-bold text-emerald-400 mt-0.5">+352%</p>
-            </div>
-            <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5">
-              <p class="text-[11px] text-zinc-500">Avg. CPC Reduction</p>
-              <p class="text-2xl font-bold text-blue-400 mt-0.5">-86%</p>
-            </div>
-          </div>
+<section class="s wrap expect"><div class="hd rv"><p class="tag">Working together</p><h2>What you can expect</h2></div><div class="grid three"><div class="card rv" style="--i:0"><h3>Numbers you can check</h3><p>Decisions rest on tracked conversions and costs.</p></div><div class="card rv" style="--i:1"><h3>Plain communication</h3><p>Updates in clear language, with direct answers to questions.</p></div><div class="card rv" style="--i:2"><h3>Care with your data</h3><p>Client names stay out of case studies.</p></div></div></section>
+<section class="s wrap" id="brands"><div class="hd rv"><p class="tag">Accounts</p><h2>22 accounts across many industries</h2><p class="sub">16 on Google Ads, 4 on Google and Meta, and 2 on Meta.</p></div><ul class="acc rv"><li><u class="lg c0" aria-hidden="true">GD</u><b>Galerie Dentaire Soleil</b><span>Dental Clinic</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c1" aria-hidden="true">FH</u><b>Fence House Dental</b><span>Dental Clinic</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c2" aria-hidden="true">PH</u><b>Precision Hair Clinic</b><span>Hair Clinic</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c3" aria-hidden="true">PL</u><b>Premier LEV</b><span>Industrial / LEV</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c0" aria-hidden="true">TD</u><b>Tampa Dog Teeth Cleaning</b><span>Pet Services</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u><u class="m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg></u></span>Google + Meta</i></li><li><u class="lg c1" aria-hidden="true">WS</u><b>WTR Services</b><span>Waste &amp; Services</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c2" aria-hidden="true">SL</u><b>Sun Leisure</b><span>E-Commerce / Leisure</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u><u class="m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg></u></span>Google + Meta</i></li><li><u class="lg c3" aria-hidden="true">RS</u><b>RMS Skips</b><span>Skip Hire</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c0" aria-hidden="true">SA</u><b>Sagastudies</b><span>Education Consultancy</span><i><span class="mk"><u class="m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg></u></span>Meta</i></li><li><u class="lg c1" aria-hidden="true">LI</u><b>Luxury India Tours</b><span>Travel &amp; Tours</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u><u class="m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg></u></span>Google + Meta</i></li><li><u class="lg c2" aria-hidden="true">SS</u><b>Signature Supplies</b><span>B2B Workwear / PPE</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c3" aria-hidden="true">LD</u><b>Lake Dental Laboratory</b><span>Dental Lab</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c0" aria-hidden="true">CD</u><b>CA Drillers</b><span>Industrial Drilling</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c1" aria-hidden="true">FS</u><b>Fine Smile Dental</b><span>Dental Clinic</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c2" aria-hidden="true">TF</u><b>Tailor Flow AI</b><span>AI Automation Agency</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c3" aria-hidden="true">WL</u><b>WestLondonLaw</b><span>Legal Services</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c0" aria-hidden="true">GL</u><b>Good LifeSpa</b><span>Wellness &amp; Spa</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c1" aria-hidden="true">LO</u><b>Longeny</b><span>Health &amp; Wellness</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c2" aria-hidden="true">PE</u><b>PPT Editor</b><span>Mobile App</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c3" aria-hidden="true">FM</u><b>Fannin Meadows RV Park</b><span>Hospitality / RV Park</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u><u class="m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg></u></span>Google + Meta</i></li><li><u class="lg c0" aria-hidden="true">EC</u><b>Enviro Corp</b><span>Environmental Services</span><i><span class="mk"><u class="g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7.5 11.5l2-2 1.5 1.5 2.5-3"/></svg></u></span>Google</i></li><li><u class="lg c1" aria-hidden="true">CI</u><b>Citysite</b><span>Job Portal</span><i><span class="mk"><u class="m"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 2.5-6 6-6s6 2 6 6M16 5a3.5 3.5 0 010 6M18 14c2 1 3 3 3 6"/></svg></u></span>Meta</i></li></ul></section>
+</main>
+<footer class="end" id="contact"><div class="wrap rv">
+<h2>Clear tracking. Honest numbers. <em>Better campaigns.</em></h2>
+<p class="sub">Have a goal where paid media matters? I'd be glad to talk.</p>
+<div class="ctas">
+<a class="cta" href="tel:+919997942929"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4c0 1-1 2-2 2A17 17 0 0 1 4 5c0-1 1-2 2-2z"/></svg><span><b>Call me</b><small>+91 9997942929</small></span><i aria-hidden="true">→</i></a>
+<a class="cta" href="mailto:Shivanshchoudhary100@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span><b>Email me</b><small>Shivanshchoudhary100@gmail.com</small></span><i aria-hidden="true">→</i></a>
+<a class="cta" href="https://linkedin.com/in/shivanshchoudhary-738a312a9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9v11M6 4v.5M11 20V9M11 13c2-5 9-5 9 1v6"/></svg><span><b>LinkedIn</b><small>View my profile</small></span><i aria-hidden="true">→</i></a>
+</div>
+<p class="copy">© 2026 Shivansh Choudhary</p>
+</div></footer>
+<script>
+document.documentElement.classList.add('js');
 
-          <!-- Animated SVG Growth Curve -->
-          <div class="rounded-xl bg-black/40 border border-white/5 p-3">
-            <div class="flex items-center justify-between text-[11px] text-zinc-500 mb-2">
-              <span>Conversion Velocity</span>
-              <span class="text-emerald-400">+12x Est. ROAS</span>
-            </div>
-            <svg viewBox="0 0 300 95" class="w-full h-24 overflow-visible">
-              <defs>
-                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
-                  <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-              <path d="M0,82 Q45,78 80,66 T160,48 T235,24 T300,8 L300,95 L0,95 Z" fill="url(#areaGrad)" />
-              <path class="chart-line" d="M0,82 Q45,78 80,66 T160,48 T235,24 T300,8" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
-              <circle cx="300" cy="8" r="4" fill="#34d399" class="animate-ping" style="transform-origin:300px 8px; opacity:0.6" />
-              <circle cx="300" cy="8" r="3.5" fill="#10b981" />
-            </svg>
-          </div>
-
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">Google Ads</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">Meta Ads</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">GTM &amp; GA4</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">Clarity</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">SpyFu</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Animated KPI Strip -->
-    <section class="py-8 border-y border-white/10 reveal">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="1.5" data-decimals="1">0</span>+</div>
-          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Years Experience</div>
-        </div>
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400"><span class="counter" data-target="22">0</span>+</div>
-          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Accounts Worked On</div>
-        </div>
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-blue-400"><span class="counter" data-target="1285">0</span></div>
-          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Leads (Top Case Study)</div>
-        </div>
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="6">0</span>+</div>
-          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Ad Platforms</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Smooth Platform Marquee -->
-    <div class="py-8 overflow-hidden relative">
-      <div class="marquee-track flex items-center gap-10 text-zinc-500 text-sm font-medium">
-        <span>Google Ads (Search, Shopping, Display, App Install)</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Meta Ads (Sales, Leads, Awareness)</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Google Tag Manager</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Google Analytics 4</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Microsoft Clarity</span><span class="text-emerald-500/50">&bull;</span>
-        <span>SpyFu</span><span class="text-emerald-500/50">&bull;</span>
-        <span>TikTok Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Microsoft / Bing Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <span>LinkedIn Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <span>ChatGPT Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <!-- Duplicate for seamless loop -->
-        <span>Google Ads (Search, Shopping, Display, App Install)</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Meta Ads (Sales, Leads, Awareness)</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Google Tag Manager</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Google Analytics 4</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Microsoft Clarity</span><span class="text-emerald-500/50">&bull;</span>
-        <span>SpyFu</span><span class="text-emerald-500/50">&bull;</span>
-        <span>TikTok Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <span>Microsoft / Bing Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <span>LinkedIn Ads</span><span class="text-emerald-500/50">&bull;</span>
-        <span>ChatGPT Ads</span><span class="text-emerald-500/50">&bull;</span>
-      </div>
-    </div>
-
-    <!-- Expertise & Core Stack -->
-    <section id="expertise" class="py-16 reveal">
-      <div class="mb-10">
-        <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Capabilities</p>
-        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Core Skills &amp; Technical Expertise</h2>
-      </div>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="spotlight-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4 font-bold">G</div>
-          <h3 class="text-lg font-semibold text-white">Core Paid Media</h3>
-          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Google Ads (Search, Shopping, Display, App Install), Meta Ads (Sales, Leads, Awareness), and fresh business account launches from scratch.</p>
-        </div>
-        <div class="spotlight-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center mb-4 font-bold">M</div>
-          <h3 class="text-lg font-semibold text-white">Additional Ad Platforms</h3>
-          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Working knowledge across TikTok Ads, Microsoft/Bing Ads, LinkedIn Ads, and ChatGPT Ads for diversified reach.</p>
-        </div>
-        <div class="spotlight-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-400 flex items-center justify-center mb-4 font-bold">T</div>
-          <h3 class="text-lg font-semibold text-white">Tracking &amp; Web Analytics</h3>
-          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">GTM, GA4, Meta Pixel, Microsoft Clarity (heatmaps &amp; session recordings), UTM architecture, and SpyFu competitor/keyword research.</p>
-        </div>
-        <div class="spotlight-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center mb-4 font-bold">C</div>
-          <h3 class="text-lg font-semibold text-white">Creative, Video &amp; Web Design</h3>
-          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Ad creative design, short video ad production &amp; hook scripting, high-converting landing page design, and structured A/B testing.</p>
-        </div>
-        <div class="spotlight-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4 font-bold">AI</div>
-          <h3 class="text-lg font-semibold text-white">AI Tools &amp; Productivity</h3>
-          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Using AI platforms like ChatGPT for ad copy variations, creative concepts, video scripts, hook testing, audience research, and daily workflows.</p>
-        </div>
-        <div class="spotlight-card rounded-2xl p-6">
-          <div class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4 font-bold">O</div>
-          <h3 class="text-lg font-semibold text-white">Optimization &amp; Client Ops</h3>
-          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">ROAS/ROI scaling, CPA/CPL reduction, full-funnel retargeting, negative keyword structuring, bid management, direct client chat, and reporting.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3 Verified NDA-Safe Case Studies -->
-    <section id="case-studies" class="py-16 reveal">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-        <div>
-          <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">NDA-Safe Results</p>
-          <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Featured Case Studies</h2>
-          <p class="text-sm text-zinc-400 mt-2">Client names, logos, URLs, and locations are omitted to maintain confidentiality.</p>
-        </div>
-        <div class="flex flex-wrap gap-2" id="cs-tabs">
-          <button data-tab="real-estate" class="cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-500 text-black transition">Residential Real Estate</button>
-          <button data-tab="combat" class="cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10 transition">Combat Sports &amp; Fitness</button>
-          <button data-tab="dental" class="cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10 transition">Dental Clinic</button>
-        </div>
-      </div>
-
-      <!-- Case Study Panels -->
-      <div id="cs-panel-real-estate" class="cs-panel spotlight-card rounded-2xl p-6 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <div>
-            <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-[11px] font-semibold">Google Ads &bull; Lead Generation</span>
-            <h3 class="text-2xl font-bold text-white mt-2">Driving Apartment Sales with Performance Marketing</h3>
-          </div>
-          <span class="text-xs text-zinc-400 border border-white/10 px-3 py-1 rounded-full">First 5 Months Results</span>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
-            <p class="text-xs text-zinc-500">Total Leads Generated</p>
-            <p class="text-3xl font-extrabold text-emerald-400 mt-1">1,285</p>
-          </div>
-          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
-            <p class="text-xs text-zinc-500">Avg. Cost Per Lead</p>
-            <p class="text-3xl font-extrabold text-white mt-1">$41</p>
-          </div>
-          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
-            <p class="text-xs text-zinc-500">Conversion Rate</p>
-            <p class="text-3xl font-extrabold text-blue-400 mt-1">9.8%</p>
-          </div>
-          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
-            <p class="text-xs text-zinc-500">Units Sold &bull; Est. ROAS</p>
-            <p class="text-3xl font-extrabold text-emerald-400 mt-1">37 <span class="text-base text-zinc-400 font-medium">/ 12x</span></p>
-          </div>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6 text-sm text-zinc-300">
-          <div>
-            <h4 class="font-semibold text-white mb-2">Strategy Executed</h4>
-            <ul class="space-y-2 text-zinc-400 list-disc list-inside">
-              <li>High-intent Search ad groups (ready-to-move, under construction, near business hubs)</li>
-              <li>Display Remarketing, YouTube walkthrough ads, and automated scaling with CRM signals</li>
-              <li>Landing page upgrades: sticky lead form, WhatsApp button, floor plans, mobile speed</li>
-            </ul>
-          </div>
-          <div>
-            <h4 class="font-semibold text-white mb-2">Tracking &amp; Optimization</h4>
-            <ul class="space-y-2 text-zinc-400 list-disc list-inside">
-              <li>GTM tracking for lead forms, WhatsApp clicks, phone calls, and brochure downloads</li>
-              <li>Shifted from Maximize Conversions to Target CPA with high-intent ad scheduling</li>
-              <li>Ongoing negative keyword pruning and headline/landing page A/B testing</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div id="cs-panel-combat" class="cs-panel hidden spotlight-card rounded-2xl p-6 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <div>
-            <span class="px-2.5 py-1 rounded-full bg-blue-500/15 text-blue-400 text-[11px] font-semibold">Google Ads &bull; Shopping &amp; Search</span>
-            <h3 class="text-2xl font-bold text-white mt-2">Combat Sports &amp; Fitness Growth</h3>
-          </div>
-          <span class="text-xs text-zinc-400 border border-white/10 px-3 py-1 rounded-full">Before vs. After Comparison</span>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6 mb-6">
-          <div class="p-5 rounded-xl bg-black/40 border border-white/5">
-            <p class="text-xs uppercase tracking-wider text-zinc-500 mb-3">Before (Dec 2023 – Nov 2024)</p>
-            <div class="space-y-3">
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-zinc-300 font-semibold">513</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-zinc-500" data-width="50%"></div></div>
-              </div>
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-zinc-300 font-semibold">&pound;2.30</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-rose-400/70" data-width="90%"></div></div>
-              </div>
-              <p class="text-xs text-zinc-500 pt-1">Impressions: 2.27M &bull; Spend: &pound;11.46k</p>
-            </div>
-          </div>
-          <div class="p-5 rounded-xl bg-emerald-500/[0.06] border border-emerald-500/25">
-            <p class="text-xs uppercase tracking-wider text-emerald-400 mb-3">After (Dec 2024 – Dec 2025)</p>
-            <div class="space-y-3">
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-emerald-400 font-bold">1,010 (+97%)</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-emerald-400" data-width="98%"></div></div>
-              </div>
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-emerald-400 font-bold">&pound;0.32 (-86%)</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-blue-400" data-width="18%"></div></div>
-              </div>
-              <p class="text-xs text-zinc-400 pt-1">Impressions: 2.07M &bull; Spend: &pound;12.3k</p>
-            </div>
-          </div>
-        </div>
-        <p class="text-sm text-zinc-400 leading-relaxed">
-          Restructured campaigns around high-intent Shopping segments and low-CPC Search capture to protect bottom-of-funnel demand, nearly doubling total conversions while cutting average CPC by 86%.
-        </p>
-      </div>
-
-      <div id="cs-panel-dental" class="cs-panel hidden spotlight-card rounded-2xl p-6 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <div>
-            <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-[11px] font-semibold">Google Ads &bull; Local Healthcare</span>
-            <h3 class="text-2xl font-bold text-white mt-2">General &amp; Cosmetic Dental Clinic</h3>
-          </div>
-          <span class="text-xs text-zinc-400 border border-white/10 px-3 py-1 rounded-full">Before vs. After Comparison</span>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6 mb-6">
-          <div class="p-5 rounded-xl bg-black/40 border border-white/5">
-            <p class="text-xs uppercase tracking-wider text-zinc-500 mb-3">Before (Apr 2024 – Apr 2025)</p>
-            <div class="space-y-3">
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-zinc-300 font-semibold">159</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-zinc-500" data-width="24%"></div></div>
-              </div>
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-zinc-300 font-semibold">CA$1.08</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-rose-400/70" data-width="78%"></div></div>
-              </div>
-              <p class="text-xs text-zinc-500 pt-1">Impressions: 807K &bull; Spend: CA$3.23K</p>
-            </div>
-          </div>
-          <div class="p-5 rounded-xl bg-emerald-500/[0.06] border border-emerald-500/25">
-            <p class="text-xs uppercase tracking-wider text-emerald-400 mb-3">After (Apr 2025 – Jan 2026)</p>
-            <div class="space-y-3">
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-emerald-400 font-bold">719 (+352%)</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-emerald-400" data-width="96%"></div></div>
-              </div>
-              <div>
-                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-emerald-400 font-bold">CA$0.68 (-37%)</span></div>
-                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-blue-400" data-width="44%"></div></div>
-              </div>
-              <p class="text-xs text-zinc-400 pt-1">Impressions: 150K &bull; Spend: CA$5.43K</p>
-            </div>
-          </div>
-        </div>
-        <p class="text-sm text-zinc-400 leading-relaxed">
-          Eliminated wasted impressions by tightening intent around routine, cosmetic, and restorative dental searches, pairing clear call-to-action messaging with trust-focused landing pages to drive a 4.5x jump in conversions.
-        </p>
-      </div>
-    </section>
-
-    <!-- Separate Brands & Accounts Worked On (No locations, not in case studies) -->
-    <section id="brands" class="py-16 reveal">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-        <div>
-          <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Account Experience</p>
-          <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Brands &amp; Accounts Worked On</h2>
-          <p class="text-sm text-zinc-400 mt-2">Additional projects managed or set up across industries (kept separate from the NDA-safe case studies above).</p>
-        </div>
-        <div class="flex gap-2">
-          <button data-filter="all" class="brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-black">All (22)</button>
-          <button data-filter="GA" class="brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10">Google Ads</button>
-          <button data-filter="Meta" class="brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10">Meta Ads</button>
-        </div>
-      </div>
-      <div id="brands-grid" class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5"></div>
-    </section>
-
-    <!-- Experience, Training & Education Timeline -->
-    <section id="experience" class="py-16 reveal">
-      <div class="grid lg:grid-cols-12 gap-10">
-        <div class="lg:col-span-7">
-          <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Career</p>
-          <h2 class="text-3xl font-bold text-white mt-1 mb-8">Experience &amp; Training</h2>
-          <div class="space-y-6 border-l border-white/10 pl-6">
-            <div class="relative">
-              <span class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-emerald-400 ring-4 ring-[#060608]"></span>
-              <p class="text-xs text-emerald-400 font-semibold">Sep 2025 – Nov 2026</p>
-              <h3 class="text-lg font-bold text-white mt-0.5">Senior PPC Executive</h3>
-              <p class="text-sm text-zinc-400">SEO Discovery Private Limited</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-zinc-400 list-disc list-inside">
-                <li>Built and scaled Search, Shopping, Display, and App campaigns for new and established brands.</li>
-                <li>Ran Meta Sales, Leads, and Brand Awareness campaigns with Meta Pixel event tracking.</li>
-                <li>Set up GTM &amp; GA4 (form, purchase, call tracking) and used Microsoft Clarity to fix drop-offs.</li>
-                <li>Designed landing pages, ran account/website audits, and produced ad creatives &amp; video scripts using ChatGPT.</li>
-                <li>Worked on TikTok, Microsoft/Bing, LinkedIn, and ChatGPT Ads; handled client chats and weekly reporting.</li>
-              </ul>
-            </div>
-            <div class="relative">
-              <span class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-blue-400 ring-4 ring-[#060608]"></span>
-              <p class="text-xs text-blue-400 font-semibold">June 2025 – Sep 2025</p>
-              <h3 class="text-lg font-bold text-white mt-0.5">PPC Executive</h3>
-              <p class="text-sm text-zinc-400">Ingenious Netsoft Pvt. Ltd.</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-zinc-400 list-disc list-inside">
-                <li>Planned and optimized paid search and social campaigns to drive quality leads at lower CPL.</li>
-                <li>Configured GTM tags and triggers for lead forms, calls, and key site actions.</li>
-                <li>Conducted keyword research, match-type structuring, negative keyword filtering, and ad A/B testing.</li>
-              </ul>
-            </div>
-            <div class="relative">
-              <span class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-zinc-500 ring-4 ring-[#060608]"></span>
-              <p class="text-xs text-zinc-400 font-semibold">March 2025 – May 2025</p>
-              <h3 class="text-lg font-bold text-white mt-0.5">PPC Training Program (Paid Training)</h3>
-              <p class="text-sm text-zinc-400">Softtrix Tech Solutions Private Limited</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-zinc-400 list-disc list-inside">
-                <li>Learned campaign setup, themed keyword lists, ad extensions, search-term reports, and bid pacing.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="lg:col-span-5">
-          <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Academics</p>
-          <h2 class="text-3xl font-bold text-white mt-1 mb-8">Education</h2>
-          <div class="space-y-4">
-            <div class="spotlight-card rounded-2xl p-5">
-              <p class="text-xs text-emerald-400 font-semibold">2024 – 2026</p>
-              <h3 class="text-base font-bold text-white mt-1">MBA in Business Analytics</h3>
-              <p class="text-sm text-zinc-400">Kurukshetra University</p>
-            </div>
-            <div class="spotlight-card rounded-2xl p-5">
-              <p class="text-xs text-blue-400 font-semibold">2019 – 2022</p>
-              <h3 class="text-base font-bold text-white mt-1">Bachelor of Arts (BA) in Economics</h3>
-              <p class="text-sm text-zinc-400">CCS University</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-16 reveal">
-      <div class="spotlight-card rounded-3xl p-8 sm:p-10 grid md:grid-cols-12 gap-8 items-center">
-        <div class="md:col-span-5">
-          <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Get In Touch</p>
-          <h2 class="text-3xl font-bold text-white mt-1">Let's Scale Your Campaigns</h2>
-          <p class="text-sm text-zinc-400 mt-3 leading-relaxed">Available for performance marketing projects, account audits, fresh campaign launches, and tracking setups.</p>
-          <div class="mt-6 space-y-2.5 text-sm text-zinc-300">
-            <p><span class="text-zinc-500">Email:</span> <a href="mailto:Shivanshchoudhary100@gmail.com" class="hover:text-emerald-400 transition">Shivanshchoudhary100@gmail.com</a></p>
-            <p><span class="text-zinc-500">Phone:</span> <a href="tel:+919997942929" class="hover:text-emerald-400 transition">+91 9997942929</a></p>
-            <p><span class="text-zinc-500">LinkedIn:</span> <a href="https://linkedin.com/in/shivanshchoudhary-738a312a9" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">shivanshchoudhary-738a312a9</a></p>
-          </div>
-        </div>
-        <form id="contact-form" class="md:col-span-7 space-y-4">
-          <div class="grid sm:grid-cols-2 gap-4">
-            <input required type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500" />
-            <input required type="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500" />
-          </div>
-          <textarea required rows="4" placeholder="Tell me about your business, goals, and ad platform..." class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500"></textarea>
-          <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm transition">
-            Send Message
-          </button>
-        </form>
-      </div>
-    </section>
-
-    <footer class="py-8 border-t border-white/10 text-center text-xs text-zinc-500">
-      &copy; 2026 Shivansh Choudhary &mdash; Performance Marketing Expert
-    </footer>
-  </main>
-
-  <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3 rounded-xl bg-emerald-500 text-black text-sm font-semibold shadow-xl">
-    Message received! I'll get back to you soon.
-  </div>
-
-  <script>
-    // Mouse Spotlight Effect
-    document.querySelectorAll('.spotlight-card').forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
-      });
-    });
-
-    // Scroll Reveal & Animated Counters
-    const revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          entry.target.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.width);
-          entry.target.querySelectorAll('.counter').forEach(c => {
-            if (c.dataset.done) return;
-            c.dataset.done = '1';
-            const target = parseFloat(c.dataset.target);
-            const decimals = parseInt(c.dataset.decimals || '0');
-            const start = performance.now();
-            const dur = 1200;
-            const step = now => {
-              const p = Math.min((now - start) / dur, 1);
-              const val = target * (1 - Math.pow(1 - p, 3));
-              c.textContent = decimals ? val.toFixed(decimals) : Math.floor(val).toLocaleString();
-              if (p < 1) requestAnimationFrame(step);
-            };
-            requestAnimationFrame(step);
-          });
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-    // Case Study Tabs
-    document.querySelectorAll('.cs-tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        const id = tab.dataset.tab;
-        document.querySelectorAll('.cs-tab').forEach(t => {
-          t.className = 'cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10 transition';
-        });
-        tab.className = 'cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-500 text-black transition';
-        document.querySelectorAll('.cs-panel').forEach(p => p.classList.add('hidden'));
-        const activePanel = document.getElementById(`cs-panel-${id}`);
-        activePanel.classList.remove('hidden');
-        setTimeout(() => {
-          activePanel.querySelectorAll('.bar-fill').forEach(b => {
-            b.style.width = '0';
-            setTimeout(() => b.style.width = b.dataset.width, 40);
-          });
-        }, 20);
-      });
-    });
-
-    // Brands & Accounts Data (Zero locations, zero personal client names/emails)
-    const brands = [
-      { name: 'Galerie Dentaire Soleil', industry: 'Dental Clinic', platform: 'GA' },
-      { name: 'Fence House Dental', industry: 'Dental Clinic', platform: 'GA' },
-      { name: 'Precision Hair Clinic', industry: 'Hair Clinic', platform: 'GA' },
-      { name: 'Premier LEV', industry: 'Industrial / LEV', platform: 'GA' },
-      { name: 'Tampa Dog Teeth Cleaning', industry: 'Pet Services', platform: 'GA' },
-      { name: 'WTR Services', industry: 'Waste & Services', platform: 'GA' },
-      { name: 'Sun Leisure', industry: 'E-Commerce / Leisure', platform: 'GA' },
-      { name: 'RMS Skips', industry: 'Skip Hire', platform: 'GA' },
-      { name: 'Sagastudies', industry: 'Education Consultancy', platform: 'Meta' },
-      { name: 'Luxury India Tours', industry: 'Travel & Tours', platform: 'GA' },
-      { name: 'Signature Supplies', industry: 'B2B Workwear / PPE', platform: 'GA' },
-      { name: 'Lake Dental Laboratory', industry: 'Dental Lab', platform: 'GA' },
-      { name: 'CA Drillers', industry: 'Industrial Drilling', platform: 'GA' },
-      { name: 'Fine Smile Dental', industry: 'Dental Clinic', platform: 'GA' },
-      { name: 'Tailor Flow AI', industry: 'AI Automation Agency', platform: 'GA' },
-      { name: 'WestLondonLaw', industry: 'Legal Services', platform: 'GA' },
-      { name: 'Good LifeSpa', industry: 'Wellness & Spa', platform: 'GA' },
-      { name: 'Longeny', industry: 'Health & Wellness', platform: 'GA' },
-      { name: 'PPT Editor', industry: 'Mobile App', platform: 'GA' },
-      { name: 'Fannin Meadows RV Park', industry: 'Hospitality / RV Park', platform: 'GA' },
-      { name: 'Enviro Corp', industry: 'Environmental Services', platform: 'GA' },
-      { name: 'Citysite', industry: 'Job Portal', platform: 'Meta' }
-    ];
-
-    function renderBrands(filter = 'all') {
-      const grid = document.getElementById('brands-grid');
-      const list = filter === 'all' ? brands : brands.filter(b => b.platform === filter);
-      grid.innerHTML = list.map(b => `
-        <div class="spotlight-card rounded-xl p-4 flex items-center justify-between gap-2">
-          <div>
-            <p class="text-sm font-semibold text-white">${b.name}</p>
-            <p class="text-[11px] text-zinc-500 mt-0.5">${b.industry}</p>
-          </div>
-          <span class="px-2 py-0.5 rounded-md text-[10px] font-semibold ${b.platform === 'GA' ? 'bg-emerald-500/15 text-emerald-400' : 'bg-blue-500/15 text-blue-400'}">
-            ${b.platform === 'GA' ? 'Google Ads' : 'Meta Ads'}
-          </span>
-        </div>
-      `).join('');
-    }
-    renderBrands();
-
-    document.querySelectorAll('.brand-filter').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.brand-filter').forEach(b => {
-          b.className = 'brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10';
-        });
-        btn.className = 'brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-black';
-        renderBrands(btn.dataset.filter);
-      });
-    });
-
-    // Contact Form Toast
-    document.getElementById('contact-form').addEventListener('submit', e => {
-      e.preventDefault();
-      e.target.reset();
-      const toast = document.getElementById('toast');
-      toast.classList.remove('hidden');
-      setTimeout(() => toast.classList.add('hidden'), 3500);
-    });
-  </script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prog=document.querySelector('.prog'),links=[...document.querySelectorAll('nav a')],steps=document.querySelector('.steps');
+function onScroll(){
+  prog.style.transform='scaleX('+Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')';
+  let on;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.4)on=a});
+  links.forEach(a=>a.classList.toggle('on',a===on));
+  if(!still)steps.style.setProperty('--p',Math.min(1,Math.max(0,(innerHeight*.9-steps.getBoundingClientRect().top)/(innerHeight*.5))));
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+function count(el){
+  const text=el.textContent,m=text.match(/[\d,]+(\.\d+)?/);if(!m||still)return;
+  const end=parseFloat(m[0].replace(/,/g,'')),dp=m[1]?m[1].length-1:0,t0=performance.now();
+  (function step(t){const p=Math.min(1,Math.max(0,(t-t0)/1500));
+    el.textContent=p<1?text.replace(m[0],(end*(1-Math.pow(1-p,3))).toLocaleString('en-US',{minimumFractionDigits:dp,maximumFractionDigits:dp})):text;
+    if(p<1)requestAnimationFrame(step)})(t0);
+}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('in');x.target.querySelectorAll('b.n').forEach(count);io.unobserve(x.target)}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.card,.case').forEach(c=>c.addEventListener('pointermove',ev=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',ev.clientX-r.left+'px');c.style.setProperty('--y',ev.clientY-r.top+'px')}));
+</script>
 </body>
 </html>
