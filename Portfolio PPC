@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivansh Choudhary — Performance Marketing Expert</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { background-color: #060608; color: #f4f4f5; overflow-x: hidden; }
+
+    /* Subtle Animated Grid Background */
+    .bg-grid {
+      background-image: linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Aurora Ambient Glows */
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(30px, -25px) scale(1.06); }
+    }
+    .aurora-1 {
+      position: fixed; top: -15%; left: -10%; width: 52vw; height: 52vw;
+      background: radial-gradient(circle, rgba(16,185,129,0.12) 0%, rgba(16,185,129,0) 68%);
+      filter: blur(70px); pointer-events: none; z-index: 0;
+      animation: floatSlow 14s ease-in-out infinite;
+    }
+    .aurora-2 {
+      position: fixed; bottom: -15%; right: -10%; width: 48vw; height: 48vw;
+      background: radial-gradient(circle, rgba(59,130,246,0.11) 0%, rgba(59,130,246,0) 68%);
+      filter: blur(70px); pointer-events: none; z-index: 0;
+      animation: floatSlow 18s ease-in-out infinite reverse;
+    }
+
+    /* Spotlight Hover Card */
+    .spotlight-card {
+      position: relative;
+      background: rgba(17, 17, 20, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+    .spotlight-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(16,185,129,0.11), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+    .spotlight-card:hover::before { opacity: 1; }
+    .spotlight-card:hover { border-color: rgba(16, 185, 129, 0.35); transform: translateY(-2px); }
+
+    /* Marquee Animation */
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee 32s linear infinite;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+
+    /* Reveal Animation */
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Progress Bar Animation */
+    .bar-fill { width: 0; transition: width 1s cubic-bezier(0.22, 1, 0.36, 1); }
+
+    /* SVG Line Draw */
+    @keyframes drawLine {
+      to { stroke-dashoffset: 0; }
+    }
+    .chart-line {
+      stroke-dasharray: 600;
+      stroke-dashoffset: 600;
+      animation: drawLine 2s ease forwards 0.4s;
+    }
+  </style>
+</head>
+<body class="bg-grid antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <div class="aurora-1"></div>
+  <div class="aurora-2"></div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-[#060608]/80 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 font-bold tracking-tight text-white">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-blue-500 flex items-center justify-center text-black font-extrabold text-sm">SC</span>
+        <span>Shivansh Choudhary</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#expertise" class="hover:text-white transition">Expertise</a>
+        <a href="#case-studies" class="hover:text-white transition">Case Studies</a>
+        <a href="#brands" class="hover:text-white transition">Accounts</a>
+        <a href="#experience" class="hover:text-white transition">Experience</a>
+        <a href="#contact" class="px-4 py-1.5 rounded-full bg-emerald-500 text-black font-semibold hover:bg-emerald-400 transition">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10 max-w-6xl mx-auto px-5">
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 md:pt-28 md:pb-24 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-7 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-medium mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Performance Marketing Expert &bull; 1.5 Years Experience
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-white">
+          Scaling Paid Acquisition into <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-blue-400">Predictable Revenue.</span>
+        </h1>
+        <p class="mt-6 text-zinc-400 text-base sm:text-lg leading-relaxed max-w-xl">
+          Results-focused Performance Marketing Expert building, launching, and scaling high-ROI campaigns across <strong class="text-zinc-200">Google Ads</strong> and <strong class="text-zinc-200">Meta Ads</strong>—with working knowledge of TikTok, Microsoft/Bing, LinkedIn, and ChatGPT Ads. Backed by clean conversion tracking (GTM, GA4, Meta Pixel, Microsoft Clarity), high-converting landing pages, and AI-assisted creative workflows.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#case-studies" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm transition shadow-lg shadow-emerald-500/20">
+            View Case Studies
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium text-sm transition">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <!-- Animated Hero Dashboard Card -->
+      <div class="md:col-span-5 reveal">
+        <div class="spotlight-card rounded-2xl p-6 shadow-2xl">
+          <div class="flex items-center justify-between mb-5">
+            <div>
+              <p class="text-xs text-zinc-500 uppercase tracking-wider">Portfolio Performance</p>
+              <h3 class="text-lg font-bold text-white">Multi-Account Growth</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 text-xs font-semibold">LIVE</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mb-5">
+            <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5">
+              <p class="text-[11px] text-zinc-500">Top Conversion Lift</p>
+              <p class="text-2xl font-bold text-emerald-400 mt-0.5">+352%</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5">
+              <p class="text-[11px] text-zinc-500">Avg. CPC Reduction</p>
+              <p class="text-2xl font-bold text-blue-400 mt-0.5">-86%</p>
+            </div>
+          </div>
+
+          <!-- Animated SVG Growth Curve -->
+          <div class="rounded-xl bg-black/40 border border-white/5 p-3">
+            <div class="flex items-center justify-between text-[11px] text-zinc-500 mb-2">
+              <span>Conversion Velocity</span>
+              <span class="text-emerald-400">+12x Est. ROAS</span>
+            </div>
+            <svg viewBox="0 0 300 95" class="w-full h-24 overflow-visible">
+              <defs>
+                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,82 Q45,78 80,66 T160,48 T235,24 T300,8 L300,95 L0,95 Z" fill="url(#areaGrad)" />
+              <path class="chart-line" d="M0,82 Q45,78 80,66 T160,48 T235,24 T300,8" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="300" cy="8" r="4" fill="#34d399" class="animate-ping" style="transform-origin:300px 8px; opacity:0.6" />
+              <circle cx="300" cy="8" r="3.5" fill="#10b981" />
+            </svg>
+          </div>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">Google Ads</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">Meta Ads</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">GTM &amp; GA4</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">Clarity</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 text-[11px] text-zinc-300">SpyFu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated KPI Strip -->
+    <section class="py-8 border-y border-white/10 reveal">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="1.5" data-decimals="1">0</span>+</div>
+          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Years Experience</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400"><span class="counter" data-target="22">0</span>+</div>
+          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Accounts Worked On</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-blue-400"><span class="counter" data-target="1285">0</span></div>
+          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Leads (Top Case Study)</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="6">0</span>+</div>
+          <div class="text-xs text-zinc-500 mt-1 uppercase tracking-wider">Ad Platforms</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smooth Platform Marquee -->
+    <div class="py-8 overflow-hidden relative">
+      <div class="marquee-track flex items-center gap-10 text-zinc-500 text-sm font-medium">
+        <span>Google Ads (Search, Shopping, Display, App Install)</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Meta Ads (Sales, Leads, Awareness)</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Google Tag Manager</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Google Analytics 4</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Microsoft Clarity</span><span class="text-emerald-500/50">&bull;</span>
+        <span>SpyFu</span><span class="text-emerald-500/50">&bull;</span>
+        <span>TikTok Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Microsoft / Bing Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <span>LinkedIn Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <span>ChatGPT Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <!-- Duplicate for seamless loop -->
+        <span>Google Ads (Search, Shopping, Display, App Install)</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Meta Ads (Sales, Leads, Awareness)</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Google Tag Manager</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Google Analytics 4</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Microsoft Clarity</span><span class="text-emerald-500/50">&bull;</span>
+        <span>SpyFu</span><span class="text-emerald-500/50">&bull;</span>
+        <span>TikTok Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <span>Microsoft / Bing Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <span>LinkedIn Ads</span><span class="text-emerald-500/50">&bull;</span>
+        <span>ChatGPT Ads</span><span class="text-emerald-500/50">&bull;</span>
+      </div>
+    </div>
+
+    <!-- Expertise & Core Stack -->
+    <section id="expertise" class="py-16 reveal">
+      <div class="mb-10">
+        <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Capabilities</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Core Skills &amp; Technical Expertise</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="spotlight-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4 font-bold">G</div>
+          <h3 class="text-lg font-semibold text-white">Core Paid Media</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Google Ads (Search, Shopping, Display, App Install), Meta Ads (Sales, Leads, Awareness), and fresh business account launches from scratch.</p>
+        </div>
+        <div class="spotlight-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center mb-4 font-bold">M</div>
+          <h3 class="text-lg font-semibold text-white">Additional Ad Platforms</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Working knowledge across TikTok Ads, Microsoft/Bing Ads, LinkedIn Ads, and ChatGPT Ads for diversified reach.</p>
+        </div>
+        <div class="spotlight-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-400 flex items-center justify-center mb-4 font-bold">T</div>
+          <h3 class="text-lg font-semibold text-white">Tracking &amp; Web Analytics</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">GTM, GA4, Meta Pixel, Microsoft Clarity (heatmaps &amp; session recordings), UTM architecture, and SpyFu competitor/keyword research.</p>
+        </div>
+        <div class="spotlight-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center mb-4 font-bold">C</div>
+          <h3 class="text-lg font-semibold text-white">Creative, Video &amp; Web Design</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Ad creative design, short video ad production &amp; hook scripting, high-converting landing page design, and structured A/B testing.</p>
+        </div>
+        <div class="spotlight-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4 font-bold">AI</div>
+          <h3 class="text-lg font-semibold text-white">AI Tools &amp; Productivity</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">Using AI platforms like ChatGPT for ad copy variations, creative concepts, video scripts, hook testing, audience research, and daily workflows.</p>
+        </div>
+        <div class="spotlight-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4 font-bold">O</div>
+          <h3 class="text-lg font-semibold text-white">Optimization &amp; Client Ops</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">ROAS/ROI scaling, CPA/CPL reduction, full-funnel retargeting, negative keyword structuring, bid management, direct client chat, and reporting.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Verified NDA-Safe Case Studies -->
+    <section id="case-studies" class="py-16 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">NDA-Safe Results</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Featured Case Studies</h2>
+          <p class="text-sm text-zinc-400 mt-2">Client names, logos, URLs, and locations are omitted to maintain confidentiality.</p>
+        </div>
+        <div class="flex flex-wrap gap-2" id="cs-tabs">
+          <button data-tab="real-estate" class="cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-500 text-black transition">Residential Real Estate</button>
+          <button data-tab="combat" class="cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10 transition">Combat Sports &amp; Fitness</button>
+          <button data-tab="dental" class="cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10 transition">Dental Clinic</button>
+        </div>
+      </div>
+
+      <!-- Case Study Panels -->
+      <div id="cs-panel-real-estate" class="cs-panel spotlight-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+          <div>
+            <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-[11px] font-semibold">Google Ads &bull; Lead Generation</span>
+            <h3 class="text-2xl font-bold text-white mt-2">Driving Apartment Sales with Performance Marketing</h3>
+          </div>
+          <span class="text-xs text-zinc-400 border border-white/10 px-3 py-1 rounded-full">First 5 Months Results</span>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
+            <p class="text-xs text-zinc-500">Total Leads Generated</p>
+            <p class="text-3xl font-extrabold text-emerald-400 mt-1">1,285</p>
+          </div>
+          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
+            <p class="text-xs text-zinc-500">Avg. Cost Per Lead</p>
+            <p class="text-3xl font-extrabold text-white mt-1">$41</p>
+          </div>
+          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
+            <p class="text-xs text-zinc-500">Conversion Rate</p>
+            <p class="text-3xl font-extrabold text-blue-400 mt-1">9.8%</p>
+          </div>
+          <div class="p-4 rounded-xl bg-black/40 border border-white/5">
+            <p class="text-xs text-zinc-500">Units Sold &bull; Est. ROAS</p>
+            <p class="text-3xl font-extrabold text-emerald-400 mt-1">37 <span class="text-base text-zinc-400 font-medium">/ 12x</span></p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 text-sm text-zinc-300">
+          <div>
+            <h4 class="font-semibold text-white mb-2">Strategy Executed</h4>
+            <ul class="space-y-2 text-zinc-400 list-disc list-inside">
+              <li>High-intent Search ad groups (ready-to-move, under construction, near business hubs)</li>
+              <li>Display Remarketing, YouTube walkthrough ads, and automated scaling with CRM signals</li>
+              <li>Landing page upgrades: sticky lead form, WhatsApp button, floor plans, mobile speed</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold text-white mb-2">Tracking &amp; Optimization</h4>
+            <ul class="space-y-2 text-zinc-400 list-disc list-inside">
+              <li>GTM tracking for lead forms, WhatsApp clicks, phone calls, and brochure downloads</li>
+              <li>Shifted from Maximize Conversions to Target CPA with high-intent ad scheduling</li>
+              <li>Ongoing negative keyword pruning and headline/landing page A/B testing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="cs-panel-combat" class="cs-panel hidden spotlight-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+          <div>
+            <span class="px-2.5 py-1 rounded-full bg-blue-500/15 text-blue-400 text-[11px] font-semibold">Google Ads &bull; Shopping &amp; Search</span>
+            <h3 class="text-2xl font-bold text-white mt-2">Combat Sports &amp; Fitness Growth</h3>
+          </div>
+          <span class="text-xs text-zinc-400 border border-white/10 px-3 py-1 rounded-full">Before vs. After Comparison</span>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div class="p-5 rounded-xl bg-black/40 border border-white/5">
+            <p class="text-xs uppercase tracking-wider text-zinc-500 mb-3">Before (Dec 2023 – Nov 2024)</p>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-zinc-300 font-semibold">513</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-zinc-500" data-width="50%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-zinc-300 font-semibold">&pound;2.30</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-rose-400/70" data-width="90%"></div></div>
+              </div>
+              <p class="text-xs text-zinc-500 pt-1">Impressions: 2.27M &bull; Spend: &pound;11.46k</p>
+            </div>
+          </div>
+          <div class="p-5 rounded-xl bg-emerald-500/[0.06] border border-emerald-500/25">
+            <p class="text-xs uppercase tracking-wider text-emerald-400 mb-3">After (Dec 2024 – Dec 2025)</p>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-emerald-400 font-bold">1,010 (+97%)</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-emerald-400" data-width="98%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-emerald-400 font-bold">&pound;0.32 (-86%)</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-blue-400" data-width="18%"></div></div>
+              </div>
+              <p class="text-xs text-zinc-400 pt-1">Impressions: 2.07M &bull; Spend: &pound;12.3k</p>
+            </div>
+          </div>
+        </div>
+        <p class="text-sm text-zinc-400 leading-relaxed">
+          Restructured campaigns around high-intent Shopping segments and low-CPC Search capture to protect bottom-of-funnel demand, nearly doubling total conversions while cutting average CPC by 86%.
+        </p>
+      </div>
+
+      <div id="cs-panel-dental" class="cs-panel hidden spotlight-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+          <div>
+            <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-[11px] font-semibold">Google Ads &bull; Local Healthcare</span>
+            <h3 class="text-2xl font-bold text-white mt-2">General &amp; Cosmetic Dental Clinic</h3>
+          </div>
+          <span class="text-xs text-zinc-400 border border-white/10 px-3 py-1 rounded-full">Before vs. After Comparison</span>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div class="p-5 rounded-xl bg-black/40 border border-white/5">
+            <p class="text-xs uppercase tracking-wider text-zinc-500 mb-3">Before (Apr 2024 – Apr 2025)</p>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-zinc-300 font-semibold">159</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-zinc-500" data-width="24%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-zinc-300 font-semibold">CA$1.08</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-rose-400/70" data-width="78%"></div></div>
+              </div>
+              <p class="text-xs text-zinc-500 pt-1">Impressions: 807K &bull; Spend: CA$3.23K</p>
+            </div>
+          </div>
+          <div class="p-5 rounded-xl bg-emerald-500/[0.06] border border-emerald-500/25">
+            <p class="text-xs uppercase tracking-wider text-emerald-400 mb-3">After (Apr 2025 – Jan 2026)</p>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Conversions</span><span class="text-emerald-400 font-bold">719 (+352%)</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-emerald-400" data-width="96%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs mb-1"><span>Avg. CPC</span><span class="text-emerald-400 font-bold">CA$0.68 (-37%)</span></div>
+                <div class="h-2 rounded-full bg-white/10"><div class="bar-fill h-full rounded-full bg-blue-400" data-width="44%"></div></div>
+              </div>
+              <p class="text-xs text-zinc-400 pt-1">Impressions: 150K &bull; Spend: CA$5.43K</p>
+            </div>
+          </div>
+        </div>
+        <p class="text-sm text-zinc-400 leading-relaxed">
+          Eliminated wasted impressions by tightening intent around routine, cosmetic, and restorative dental searches, pairing clear call-to-action messaging with trust-focused landing pages to drive a 4.5x jump in conversions.
+        </p>
+      </div>
+    </section>
+
+    <!-- Separate Brands & Accounts Worked On (No locations, not in case studies) -->
+    <section id="brands" class="py-16 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Account Experience</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white mt-1">Brands &amp; Accounts Worked On</h2>
+          <p class="text-sm text-zinc-400 mt-2">Additional projects managed or set up across industries (kept separate from the NDA-safe case studies above).</p>
+        </div>
+        <div class="flex gap-2">
+          <button data-filter="all" class="brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-black">All (22)</button>
+          <button data-filter="GA" class="brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10">Google Ads</button>
+          <button data-filter="Meta" class="brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10">Meta Ads</button>
+        </div>
+      </div>
+      <div id="brands-grid" class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5"></div>
+    </section>
+
+    <!-- Experience, Training & Education Timeline -->
+    <section id="experience" class="py-16 reveal">
+      <div class="grid lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Career</p>
+          <h2 class="text-3xl font-bold text-white mt-1 mb-8">Experience &amp; Training</h2>
+          <div class="space-y-6 border-l border-white/10 pl-6">
+            <div class="relative">
+              <span class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-emerald-400 ring-4 ring-[#060608]"></span>
+              <p class="text-xs text-emerald-400 font-semibold">Sep 2025 – Nov 2026</p>
+              <h3 class="text-lg font-bold text-white mt-0.5">Senior PPC Executive</h3>
+              <p class="text-sm text-zinc-400">SEO Discovery Private Limited</p>
+              <ul class="mt-3 space-y-1.5 text-sm text-zinc-400 list-disc list-inside">
+                <li>Built and scaled Search, Shopping, Display, and App campaigns for new and established brands.</li>
+                <li>Ran Meta Sales, Leads, and Brand Awareness campaigns with Meta Pixel event tracking.</li>
+                <li>Set up GTM &amp; GA4 (form, purchase, call tracking) and used Microsoft Clarity to fix drop-offs.</li>
+                <li>Designed landing pages, ran account/website audits, and produced ad creatives &amp; video scripts using ChatGPT.</li>
+                <li>Worked on TikTok, Microsoft/Bing, LinkedIn, and ChatGPT Ads; handled client chats and weekly reporting.</li>
+              </ul>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-blue-400 ring-4 ring-[#060608]"></span>
+              <p class="text-xs text-blue-400 font-semibold">June 2025 – Sep 2025</p>
+              <h3 class="text-lg font-bold text-white mt-0.5">PPC Executive</h3>
+              <p class="text-sm text-zinc-400">Ingenious Netsoft Pvt. Ltd.</p>
+              <ul class="mt-3 space-y-1.5 text-sm text-zinc-400 list-disc list-inside">
+                <li>Planned and optimized paid search and social campaigns to drive quality leads at lower CPL.</li>
+                <li>Configured GTM tags and triggers for lead forms, calls, and key site actions.</li>
+                <li>Conducted keyword research, match-type structuring, negative keyword filtering, and ad A/B testing.</li>
+              </ul>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-zinc-500 ring-4 ring-[#060608]"></span>
+              <p class="text-xs text-zinc-400 font-semibold">March 2025 – May 2025</p>
+              <h3 class="text-lg font-bold text-white mt-0.5">PPC Training Program (Paid Training)</h3>
+              <p class="text-sm text-zinc-400">Softtrix Tech Solutions Private Limited</p>
+              <ul class="mt-3 space-y-1.5 text-sm text-zinc-400 list-disc list-inside">
+                <li>Learned campaign setup, themed keyword lists, ad extensions, search-term reports, and bid pacing.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Academics</p>
+          <h2 class="text-3xl font-bold text-white mt-1 mb-8">Education</h2>
+          <div class="space-y-4">
+            <div class="spotlight-card rounded-2xl p-5">
+              <p class="text-xs text-emerald-400 font-semibold">2024 – 2026</p>
+              <h3 class="text-base font-bold text-white mt-1">MBA in Business Analytics</h3>
+              <p class="text-sm text-zinc-400">Kurukshetra University</p>
+            </div>
+            <div class="spotlight-card rounded-2xl p-5">
+              <p class="text-xs text-blue-400 font-semibold">2019 – 2022</p>
+              <h3 class="text-base font-bold text-white mt-1">Bachelor of Arts (BA) in Economics</h3>
+              <p class="text-sm text-zinc-400">CCS University</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 reveal">
+      <div class="spotlight-card rounded-3xl p-8 sm:p-10 grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Get In Touch</p>
+          <h2 class="text-3xl font-bold text-white mt-1">Let's Scale Your Campaigns</h2>
+          <p class="text-sm text-zinc-400 mt-3 leading-relaxed">Available for performance marketing projects, account audits, fresh campaign launches, and tracking setups.</p>
+          <div class="mt-6 space-y-2.5 text-sm text-zinc-300">
+            <p><span class="text-zinc-500">Email:</span> <a href="mailto:Shivanshchoudhary100@gmail.com" class="hover:text-emerald-400 transition">Shivanshchoudhary100@gmail.com</a></p>
+            <p><span class="text-zinc-500">Phone:</span> <a href="tel:+919997942929" class="hover:text-emerald-400 transition">+91 9997942929</a></p>
+            <p><span class="text-zinc-500">LinkedIn:</span> <a href="https://linkedin.com/in/shivanshchoudhary-738a312a9" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">shivanshchoudhary-738a312a9</a></p>
+          </div>
+        </div>
+        <form id="contact-form" class="md:col-span-7 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input required type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500" />
+            <input required type="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500" />
+          </div>
+          <textarea required rows="4" placeholder="Tell me about your business, goals, and ad platform..." class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-emerald-500"></textarea>
+          <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm transition">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="py-8 border-t border-white/10 text-center text-xs text-zinc-500">
+      &copy; 2026 Shivansh Choudhary &mdash; Performance Marketing Expert
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3 rounded-xl bg-emerald-500 text-black text-sm font-semibold shadow-xl">
+    Message received! I'll get back to you soon.
+  </div>
+
+  <script>
+    // Mouse Spotlight Effect
+    document.querySelectorAll('.spotlight-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    // Scroll Reveal & Animated Counters
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          entry.target.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.width);
+          entry.target.querySelectorAll('.counter').forEach(c => {
+            if (c.dataset.done) return;
+            c.dataset.done = '1';
+            const target = parseFloat(c.dataset.target);
+            const decimals = parseInt(c.dataset.decimals || '0');
+            const start = performance.now();
+            const dur = 1200;
+            const step = now => {
+              const p = Math.min((now - start) / dur, 1);
+              const val = target * (1 - Math.pow(1 - p, 3));
+              c.textContent = decimals ? val.toFixed(decimals) : Math.floor(val).toLocaleString();
+              if (p < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+          });
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Case Study Tabs
+    document.querySelectorAll('.cs-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const id = tab.dataset.tab;
+        document.querySelectorAll('.cs-tab').forEach(t => {
+          t.className = 'cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10 hover:bg-white/10 transition';
+        });
+        tab.className = 'cs-tab px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-500 text-black transition';
+        document.querySelectorAll('.cs-panel').forEach(p => p.classList.add('hidden'));
+        const activePanel = document.getElementById(`cs-panel-${id}`);
+        activePanel.classList.remove('hidden');
+        setTimeout(() => {
+          activePanel.querySelectorAll('.bar-fill').forEach(b => {
+            b.style.width = '0';
+            setTimeout(() => b.style.width = b.dataset.width, 40);
+          });
+        }, 20);
+      });
+    });
+
+    // Brands & Accounts Data (Zero locations, zero personal client names/emails)
+    const brands = [
+      { name: 'Galerie Dentaire Soleil', industry: 'Dental Clinic', platform: 'GA' },
+      { name: 'Fence House Dental', industry: 'Dental Clinic', platform: 'GA' },
+      { name: 'Precision Hair Clinic', industry: 'Hair Clinic', platform: 'GA' },
+      { name: 'Premier LEV', industry: 'Industrial / LEV', platform: 'GA' },
+      { name: 'Tampa Dog Teeth Cleaning', industry: 'Pet Services', platform: 'GA' },
+      { name: 'WTR Services', industry: 'Waste & Services', platform: 'GA' },
+      { name: 'Sun Leisure', industry: 'E-Commerce / Leisure', platform: 'GA' },
+      { name: 'RMS Skips', industry: 'Skip Hire', platform: 'GA' },
+      { name: 'Sagastudies', industry: 'Education Consultancy', platform: 'Meta' },
+      { name: 'Luxury India Tours', industry: 'Travel & Tours', platform: 'GA' },
+      { name: 'Signature Supplies', industry: 'B2B Workwear / PPE', platform: 'GA' },
+      { name: 'Lake Dental Laboratory', industry: 'Dental Lab', platform: 'GA' },
+      { name: 'CA Drillers', industry: 'Industrial Drilling', platform: 'GA' },
+      { name: 'Fine Smile Dental', industry: 'Dental Clinic', platform: 'GA' },
+      { name: 'Tailor Flow AI', industry: 'AI Automation Agency', platform: 'GA' },
+      { name: 'WestLondonLaw', industry: 'Legal Services', platform: 'GA' },
+      { name: 'Good LifeSpa', industry: 'Wellness & Spa', platform: 'GA' },
+      { name: 'Longeny', industry: 'Health & Wellness', platform: 'GA' },
+      { name: 'PPT Editor', industry: 'Mobile App', platform: 'GA' },
+      { name: 'Fannin Meadows RV Park', industry: 'Hospitality / RV Park', platform: 'GA' },
+      { name: 'Enviro Corp', industry: 'Environmental Services', platform: 'GA' },
+      { name: 'Citysite', industry: 'Job Portal', platform: 'Meta' }
+    ];
+
+    function renderBrands(filter = 'all') {
+      const grid = document.getElementById('brands-grid');
+      const list = filter === 'all' ? brands : brands.filter(b => b.platform === filter);
+      grid.innerHTML = list.map(b => `
+        <div class="spotlight-card rounded-xl p-4 flex items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-semibold text-white">${b.name}</p>
+            <p class="text-[11px] text-zinc-500 mt-0.5">${b.industry}</p>
+          </div>
+          <span class="px-2 py-0.5 rounded-md text-[10px] font-semibold ${b.platform === 'GA' ? 'bg-emerald-500/15 text-emerald-400' : 'bg-blue-500/15 text-blue-400'}">
+            ${b.platform === 'GA' ? 'Google Ads' : 'Meta Ads'}
+          </span>
+        </div>
+      `).join('');
+    }
+    renderBrands();
+
+    document.querySelectorAll('.brand-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.brand-filter').forEach(b => {
+          b.className = 'brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-zinc-300 border border-white/10';
+        });
+        btn.className = 'brand-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-black';
+        renderBrands(btn.dataset.filter);
+      });
+    });
+
+    // Contact Form Toast
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.reset();
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    });
+  </script>
+</body>
+</html>
